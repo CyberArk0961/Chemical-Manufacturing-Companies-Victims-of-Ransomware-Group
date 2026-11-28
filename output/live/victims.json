@@ -1,8 +1,64 @@
 {
- "last_updated": "2026-11-28T14:14:42.889Z",
+ "last_updated": "2026-11-28T21:47:35.835Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "netprevencion.app",
+   "group": "Puppeteer",
+   "discovered": "2026-11-28T16:54:55.084871+00:00",
+   "attackdate": "2026-11-28T16:12:09.495000+00:00",
+   "country": "AR",
+   "activity": "Technology",
+   "website": "netprevencion.app",
+   "description": "[AI generated] N/A",
+   "permalink": "https://www.ransomware.live/id/bmV0cHJldmVuY2lvbi5hcHBAUHVwcGV0ZWVy",
+   "press": "",
+   "infostealer": true,
+   "id": "bmV0cHJldmVuY2lvbi5hcHBAUHVwcGV0ZWVy"
+  },
+  {
+   "victim": "Chaparral Software",
+   "group": "rhysida",
+   "discovered": "2026-11-28T16:08:41.354136+00:00",
+   "attackdate": "2026-11-28T16:08:02.043133+00:00",
+   "country": "",
+   "activity": "Technology",
+   "website": "",
+   "description": "Chaparral Software Chaparral Software is an independent AI diagnostics and consulting firm based in Agoura Hills, California, providing technical due diligence and audits of AI initiatives.    More",
+   "permalink": "https://www.ransomware.live/id/Q2hhcGFycmFsIFNvZnR3YXJlQHJoeXNpZGE",
+   "press": "",
+   "infostealer": false,
+   "id": "Q2hhcGFycmFsIFNvZnR3YXJlQHJoeXNpZGE"
+  },
+  {
+   "victim": "Decor-rest Furniture",
+   "group": "qilin",
+   "discovered": "2026-11-28T16:07:37.650868+00:00",
+   "attackdate": "2026-11-28T00:00:00+00:00",
+   "country": "CA",
+   "activity": "Retail & E-Commerce",
+   "website": "www.decor-rest.com",
+   "description": "N/A",
+   "permalink": "https://www.ransomware.live/id/RGVjb3ItcmVzdCBGdXJuaXR1cmVAcWlsaW4",
+   "press": "",
+   "infostealer": false,
+   "id": "RGVjb3ItcmVzdCBGdXJuaXR1cmVAcWlsaW4"
+  },
+  {
+   "victim": "Dirjen Imigrasi Hendarsam Marantoko membantah",
+   "group": "HYFLOCK",
+   "discovered": "2026-11-28T14:52:10.923809+00:00",
+   "attackdate": "2026-11-28T14:44:02+00:00",
+   "country": "ID",
+   "activity": "Government & Defense",
+   "website": "imigrasi.go.id",
+   "description": "Director of the Immigration Bureau, get ready to resign. Please contact us as soon as possible to resolve this matter. KODE_KEWARGANEGARAAN,KODE_JENIS_IDENTITAS,JENIS_IDENTITAS,NIK,TANGGAL_LAHIR,TEMPAT_LAHIR,KODE_JENIS_KELAMIN,JENIS_KELAMIN,KODE_STATUS_SIPIL,STATUS_SIPIL,NAMA_LENGKAP,NAMA_DI_PASPOR,ALAMAT_DOMISILI,PROVINSI_DOMISILI,KABUPATEN_DOMISILI,KECAMATAN_DOMISILI,EMAIL,NO_HP,KODE_PEKERJAAN,PEKERJAAN,KODE_JABATAN,JABATAN,KODE_INSTANSI,INSTANSI,KODE_BILLING,KODE_METODE_PEMBAYARAN,METODE_PEMBAYARAN,NTB,NTPN,MATA_UANG,TOTAL_BIAYA,TANGGAL_TRANSAKSI,STATUS_BILLING,KODE_PERMOHONAN,ID_SATUAN_KER",
+   "permalink": "https://www.ransomware.live/id/RGlyamVuIEltaWdyYXNpIEhlbmRhcnNhbSBNYXJhbnRva28gbWVtYmFudGFoQEhZRkxPQ0s",
+   "press": "",
+   "infostealer": true,
+   "id": "RGlyamVuIEltaWdyYXNpIEhlbmRhcnNhbSBNYXJhbnRva28gbWVtYmFudGFoQEhZRkxPQ0s"
+  },
   {
    "victim": "Servicios Integrales de Salud SiSalud",
    "group": "rhysida",
@@ -1346,62 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "UGx1bWJzIExpbWl0ZWRAYXVyb3Jh"
-  },
-  {
-   "victim": "Y***c",
-   "group": "SilentVault",
-   "discovered": "2026-11-25T15:00:17.630152+00:00",
-   "attackdate": "2026-11-25T00:00:00+00:00",
-   "country": "",
-   "activity": "Not Found",
-   "website": "",
-   "description": "Status: PENDING\nDeadline: 2026-12-02T14:00:00+00:00",
-   "permalink": "https://www.ransomware.live/id/WSoqKmNAU2lsZW50VmF1bHQ",
-   "press": "",
-   "infostealer": false,
-   "id": "WSoqKmNAU2lsZW50VmF1bHQ"
-  },
-  {
-   "victim": "B***p",
-   "group": "SilentVault",
-   "discovered": "2026-11-25T14:59:43.840127+00:00",
-   "attackdate": "2026-11-25T00:00:00+00:00",
-   "country": "",
-   "activity": "Not Found",
-   "website": "",
-   "description": "Status: PENDING\nDeadline: 2026-12-02T14:00:00+00:00",
-   "permalink": "https://www.ransomware.live/id/QioqKnBAU2lsZW50VmF1bHQ",
-   "press": "",
-   "infostealer": false,
-   "id": "QioqKnBAU2lsZW50VmF1bHQ"
-  },
-  {
-   "victim": "A***.",
-   "group": "SilentVault",
-   "discovered": "2026-11-25T14:59:11.307718+00:00",
-   "attackdate": "2026-11-25T00:00:00+00:00",
-   "country": "",
-   "activity": "Not Found",
-   "website": "",
-   "description": "Status: PENDING\nDeadline: 2026-12-02T14:00:00+00:00",
-   "permalink": "https://www.ransomware.live/id/QSoqKi5AU2lsZW50VmF1bHQ",
-   "press": "",
-   "infostealer": false,
-   "id": "QSoqKi5AU2lsZW50VmF1bHQ"
-  },
-  {
-   "victim": "M***s",
-   "group": "SilentVault",
-   "discovered": "2026-11-25T14:58:38.782006+00:00",
-   "attackdate": "2026-11-25T00:00:00+00:00",
-   "country": "",
-   "activity": "Not Found",
-   "website": "",
-   "description": "Status: PENDING\nDeadline: 2026-12-02T14:00:00+00:00",
-   "permalink": "https://www.ransomware.live/id/TSoqKnNAU2lsZW50VmF1bHQ",
-   "press": "",
-   "infostealer": false,
-   "id": "TSoqKnNAU2lsZW50VmF1bHQ"
   }
  ]
 }
