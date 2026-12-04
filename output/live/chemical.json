@@ -1,13 +1,58 @@
 {
- "last_updated": "2026-12-04T09:01:51.808Z",
+ "last_updated": "2026-12-04T18:02:06.060Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1724,
+ "count": 1726,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 156,
+ "chemical_matches": 155,
  "victims": [
+  {
+   "victim": "Fly Timber Company",
+   "group": "Doommageddon",
+   "discovered": "2026-12-04T14:22:02.114099+00:00",
+   "attackdate": "2026-12-04T14:21:45.924507+00:00",
+   "country": "",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Status: upcoming | Deadline: 2026-12-14T00:00:00Z",
+   "permalink": "https://www.ransomware.live/id/Rmx5IFRpbWJlciBDb21wYW55QERvb21tYWdlZGRvbg",
+   "press": "",
+   "infostealer": false,
+   "id": "Rmx5IFRpbWJlciBDb21wYW55QERvb21tYWdlZGRvbg",
+   "chemical": false
+  },
+  {
+   "victim": "INNER-TITE",
+   "group": "qilin",
+   "discovered": "2026-12-04T14:08:57.501054+00:00",
+   "attackdate": "2026-12-04T00:00:00+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "www.inner-tite.com",
+   "description": "N/A",
+   "permalink": "https://www.ransomware.live/id/SU5ORVItVElURUBxaWxpbg",
+   "press": "",
+   "infostealer": false,
+   "id": "SU5ORVItVElURUBxaWxpbg",
+   "chemical": false
+  },
+  {
+   "victim": "Toyota",
+   "group": "everest",
+   "discovered": "2026-12-04T12:34:42.928450+00:00",
+   "attackdate": "2026-12-04T11:30:56.435121+00:00",
+   "country": "JP",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "[AI generated] Toyota Motor Corporation is a Japanese multinational automotive manufacturer headquartered in Toyota City, Aichi, Japan. It designs, manufactures, and sells passenger cars, trucks, buses, and related parts, and is a leader in hybrid and fuel-cell vehicle technology. Operating globally with manufacturing plants and sales networks across North America, Europe, and Asia, it is one of the world's largest automakers by production volume.",
+   "permalink": "https://www.ransomware.live/id/VG95b3RhQGV2ZXJlc3Q",
+   "press": "",
+   "infostealer": false,
+   "id": "VG95b3RhQGV2ZXJlc3Q",
+   "chemical": false
+  },
   {
    "victim": "sagresinformatica.com.br",
    "group": "m3rx",
@@ -142,21 +187,6 @@
    "infostealer": true,
    "id": "cHJhaXJpZWx1YmUuY2FAQW9xaW4",
    "chemical": false
-  },
-  {
-   "victim": "Btech C",
-   "group": "Aoqin",
-   "discovered": "2026-12-02T17:20:31.807232+00:00",
-   "attackdate": "2026-12-02T17:20:14.558535+00:00",
-   "country": "ES",
-   "activity": "Other",
-   "website": "",
-   "description": "Btech Group specializes in industrial engineering, focusing on providing innovative and efficient solutions to meet the challenges of the industry. With over 400 engineers, they offer a wide range of services including product design, system engineering, simulation, and technical consulting. Their clients span various sectors such as automotive, aerospace, railway, chemical, and energy, aiming to enhance competitiveness through sustainable and clean technologies. Committed to quality and safety, Btech Group collaborates closely with clients to deliver tailored projects from initial design to i",
-   "permalink": "https://www.ransomware.live/id/QnRlY2ggQ0BBb3Fpbg",
-   "press": "",
-   "infostealer": false,
-   "id": "QnRlY2ggQ0BBb3Fpbg",
-   "chemical": true
   },
   {
    "victim": "GRANZOTTO - Industrial Systemsfor Liquids, IGITECH SRL",
