@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-05T01:00:00.954Z",
+ "last_updated": "2026-12-05T09:08:10.772Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1734,
+ "count": 1735,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 154,
  "victims": [
+  {
+   "victim": "Graphic Packaging International",
+   "group": "takahashi",
+   "discovered": "2026-12-05T03:43:27.351497+00:00",
+   "attackdate": "2026-12-05T03:43:09.030931+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "31,745 employees · 25,559 SSNs · 25,636 DOB · 24,965 next-of-kin · 23,413 salary records · sample public | Publication deadline: 2026-12-20T23:59:59Z",
+   "permalink": "https://www.ransomware.live/id/R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk",
+   "press": "",
+   "infostealer": false,
+   "id": "R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk",
+   "chemical": false
+  },
   {
    "victim": "Acutran Transformers",
    "group": "thegentlemen",
