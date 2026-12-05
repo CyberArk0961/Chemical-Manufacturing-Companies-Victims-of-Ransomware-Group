@@ -1,7 +1,7 @@
 {
- "last_updated": "2026-12-05T09:08:10.772Z",
+ "last_updated": "2026-12-05T18:03:26.319Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1735,
+ "count": 1737,
  "months": 12,
  "sectors": [
   "Manufacturing"
@@ -9,17 +9,47 @@
  "chemical_matches": 154,
  "victims": [
   {
+   "victim": "Leware Construction Company of Florida",
+   "group": "akira",
+   "discovered": "2026-12-05T12:27:13.450141+00:00",
+   "attackdate": "2026-12-05T12:27:12.204159+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Leware Construction Company is a Florida bridge contractor specializing in major bridge constr\nuction: intermediate bridges, prestressed piling, prestressed beams, pile driving, sheet pilin\ng installation, heavy civil bridge work, marine construction, repair/rehabilitation, and deck \noverlays.\n\nHere is the access to 30gb of corporate data. Employee personal information (DLs, SSNs), contr\nacts and agreements, client info and so on.\n\nClick the download button.\n\nYou will find several password-free archives. Click on any of them to start the download.\n",
+   "permalink": "https://www.ransomware.live/id/TGV3YXJlIENvbnN0cnVjdGlvbiBDb21wYW55IG9mIEZsb3JpZGFAYWtpcmE",
+   "press": "",
+   "infostealer": false,
+   "id": "TGV3YXJlIENvbnN0cnVjdGlvbiBDb21wYW55IG9mIEZsb3JpZGFAYWtpcmE",
+   "chemical": false
+  },
+  {
+   "victim": "NCM Engineering",
+   "group": "qilin",
+   "discovered": "2026-12-05T12:13:38.864956+00:00",
+   "attackdate": "2026-12-05T00:00:00+00:00",
+   "country": "GB",
+   "activity": "Manufacturing",
+   "website": "www.ncmcivil.com",
+   "description": "N/A",
+   "permalink": "https://www.ransomware.live/id/TkNNIEVuZ2luZWVyaW5nQHFpbGlu",
+   "press": "",
+   "infostealer": false,
+   "id": "TkNNIEVuZ2luZWVyaW5nQHFpbGlu",
+   "chemical": false
+  },
+  {
    "victim": "Graphic Packaging International",
    "group": "takahashi",
    "discovered": "2026-12-05T03:43:27.351497+00:00",
    "attackdate": "2026-12-05T03:43:09.030931+00:00",
    "country": "US",
    "activity": "Manufacturing",
-   "website": "",
+   "website": "graphicpkg.com",
    "description": "31,745 employees · 25,559 SSNs · 25,636 DOB · 24,965 next-of-kin · 23,413 salary records · sample public | Publication deadline: 2026-12-20T23:59:59Z",
    "permalink": "https://www.ransomware.live/id/R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk",
    "press": "",
-   "infostealer": false,
+   "infostealer": true,
    "id": "R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk",
    "chemical": false
   },
@@ -178,7 +208,7 @@
    "group": "Alduin",
    "discovered": "2026-12-04T18:16:36.417482+00:00",
    "attackdate": "2026-12-03T00:00:00+00:00",
-   "country": "JP",
+   "country": "FR",
    "activity": "Manufacturing",
    "website": "toyota.fr",
    "description": "Toyota, Japanese car manufacturer. It allows individuals and professionals to discover new and used vehicles, reportedly had a leaked 19,167 KB JSONL file containing customers data, including first name, last name, email address, phone number, customer ID, user ID, supplier ID, country code, user type, customer group, agency ID, company name, residential/business address, postal code, city, order ID, order reference, transaction history, order status, commercial information, payment method, order comments, delivery information, cart ID, UUID, EDI information. | Data: B2B DATA | Records: 15K | ",
