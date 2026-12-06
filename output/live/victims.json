@@ -1,8 +1,36 @@
 {
- "last_updated": "2026-12-06T00:09:22.457Z",
+ "last_updated": "2026-12-06T07:39:42.366Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "Mount Sinai Health System",
+   "group": "Redwire",
+   "discovered": "2026-12-06T04:30:59.747528+00:00",
+   "attackdate": "2026-12-06T04:30:45.483643+00:00",
+   "country": "US",
+   "activity": "Healthcare",
+   "website": "mountsinai.org",
+   "description": "Status: Pending | Leak date: 2026-12-08 13:00 UTC\nMount Sinai Health System is a US academic medical system in New York (mountsinai.org, $12.8B+ revenue)\nWe hold ≈2,400,000 research and survey records across 141 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data\nA sample is available at:\nhttp://pgapyhd5dvytvaxjvfpjmzoroeha6j3h4jn6c67ssmwvqnl2lroubfad.onion/8AqrTfB4q5SSaSkm/Mount_Sinai_Samples.7z\nPublication deadline:\n2026-12-08 13:00 UTC\n·\nTime remaining: 2d 09h 11m 20s.",
+   "permalink": "https://www.ransomware.live/id/TW91bnQgU2luYWkgSGVhbHRoIFN5c3RlbUBSZWR3aXJl",
+   "press": "",
+   "infostealer": true,
+   "id": "TW91bnQgU2luYWkgSGVhbHRoIFN5c3RlbUBSZWR3aXJl"
+  },
+  {
+   "victim": "Estes Express Lines",
+   "group": "emperador",
+   "discovered": "2026-12-06T01:51:22.013132+00:00",
+   "attackdate": "2026-12-06T00:47:00+00:00",
+   "country": "US",
+   "activity": "Transportation",
+   "website": "",
+   "description": "The dataset contains a substantial amount of personal and operational information related to drivers, terminals, and shipping operations.\n\nThe records contain 50,000 entries of sensitive personal, contact, and operational information relating to drivers, customers, and shipping facilities.\n\nThe personal information includes driver names, personal email addresses, phone numbers, associated with drivers, terminals, shippers, and consignees.\n\nThe operational data includes terminal information, facility addresses, gate access details, door codes, padlock codes, and rail yard access information.\n\nW",
+   "permalink": "https://www.ransomware.live/id/RXN0ZXMgRXhwcmVzcyBMaW5lc0BlbXBlcmFkb3I",
+   "press": "",
+   "infostealer": false,
+   "id": "RXN0ZXMgRXhwcmVzcyBMaW5lc0BlbXBlcmFkb3I"
+  },
   {
    "victim": "Mudajaya Group Berhad",
    "group": "lamashtu",
@@ -1374,34 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "Q29tcGFueSAjMzI4QE4wbg"
-  },
-  {
-   "victim": "Company #327",
-   "group": "N0n",
-   "discovered": "2026-12-04T18:51:10.269647+00:00",
-   "attackdate": "2026-12-04T18:50:52.142613+00:00",
-   "country": "GB",
-   "activity": "Not Found",
-   "website": "",
-   "description": "casual apparel retail · United Kingdom | [PENDING EXPOSURE]",
-   "permalink": "https://www.ransomware.live/id/Q29tcGFueSAjMzI3QE4wbg",
-   "press": "",
-   "infostealer": false,
-   "id": "Q29tcGFueSAjMzI3QE4wbg"
-  },
-  {
-   "victim": "Company #326",
-   "group": "N0n",
-   "discovered": "2026-12-04T18:50:33.540823+00:00",
-   "attackdate": "2026-12-04T18:50:15.703745+00:00",
-   "country": "GB",
-   "activity": "Not Found",
-   "website": "",
-   "description": "electronics distribution · United Kingdom | [PENDING EXPOSURE]",
-   "permalink": "https://www.ransomware.live/id/Q29tcGFueSAjMzI2QE4wbg",
-   "press": "",
-   "infostealer": false,
-   "id": "Q29tcGFueSAjMzI2QE4wbg"
   }
  ]
 }
