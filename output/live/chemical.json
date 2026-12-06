@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-06T00:09:22.477Z",
+ "last_updated": "2026-12-06T16:36:48.622Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1738,
+ "count": 1739,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 154,
+ "chemical_matches": 155,
  "victims": [
+  {
+   "victim": "L",
+   "group": "incransom",
+   "discovered": "2026-12-06T12:31:34.530931+00:00",
+   "attackdate": "2026-12-06T12:00:00+00:00",
+   "country": "US",
+   "activity": "Not Found",
+   "website": "",
+   "description": "Vanaire specializes in designing, manufacturing, and installing air pollution control solutions, including fume scrubbers and ventilation equipment. Their products cater to various industries such as chemical manufacturing, pharmaceuticals, food processing, and municipal wastewater treatment. The company offers a range of services including engineering, installation, maintenance, and custom fabrication to meet the specific needs of their clients. With over 20 years of experience, Vanaire is committed to providing high-quality, environmentally conscious solutions that ensure safe and breathable",
+   "permalink": "https://www.ransomware.live/id/TEBpbmNyYW5zb20",
+   "press": "",
+   "infostealer": false,
+   "id": "TEBpbmNyYW5zb20",
+   "chemical": true
+  },
   {
    "victim": "Mudajaya Group Berhad",
    "group": "lamashtu",
