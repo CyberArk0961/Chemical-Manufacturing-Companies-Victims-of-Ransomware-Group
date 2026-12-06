@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-06T16:36:48.622Z",
+ "last_updated": "2026-12-06T22:57:37.875Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1739,
+ "count": 1740,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 155,
  "victims": [
+  {
+   "victim": "Triangle Industries",
+   "group": "qilin",
+   "discovered": "2026-12-06T18:17:41.673963+00:00",
+   "attackdate": "2026-12-06T00:00:00+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "www.triangleindustries.com",
+   "description": "N/A",
+   "permalink": "https://www.ransomware.live/id/VHJpYW5nbGUgSW5kdXN0cmllc0BxaWxpbg",
+   "press": "",
+   "infostealer": false,
+   "id": "VHJpYW5nbGUgSW5kdXN0cmllc0BxaWxpbg",
+   "chemical": false
+  },
   {
    "victim": "L",
    "group": "incransom",
