@@ -1,8 +1,22 @@
 {
- "last_updated": "2026-12-05T18:03:26.305Z",
+ "last_updated": "2026-12-06T00:09:22.457Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "Mudajaya Group Berhad",
+   "group": "lamashtu",
+   "discovered": "2026-12-05T19:40:31.122171+00:00",
+   "attackdate": "2026-12-05T19:40:12.047829+00:00",
+   "country": "MY",
+   "activity": "Manufacturing",
+   "website": "mudajaya.com",
+   "description": "Mudajaya Group Berhad is a Malaysian company engaged in construction, infrastructure development, property development, power generation, and the manufacturing and trading of building materials, including cement and construction products.\r\n",
+   "permalink": "https://www.ransomware.live/id/TXVkYWpheWEgR3JvdXAgQmVyaGFkQGxhbWFzaHR1",
+   "press": "",
+   "infostealer": true,
+   "id": "TXVkYWpheWEgR3JvdXAgQmVyaGFkQGxhbWFzaHR1"
+  },
   {
    "victim": "UNKNOWN - United States",
    "group": "Vexy Ransomware",
@@ -1388,20 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "Q29tcGFueSAjMzI2QE4wbg"
-  },
-  {
-   "victim": "Company #325",
-   "group": "N0n",
-   "discovered": "2026-12-04T18:49:57.171566+00:00",
-   "attackdate": "2026-12-04T18:49:39.404574+00:00",
-   "country": "GB",
-   "activity": "Not Found",
-   "website": "",
-   "description": "online home and furniture retail · United Kingdom | [PENDING EXPOSURE]",
-   "permalink": "https://www.ransomware.live/id/Q29tcGFueSAjMzI1QE4wbg",
-   "press": "",
-   "infostealer": false,
-   "id": "Q29tcGFueSAjMzI1QE4wbg"
   }
  ]
 }
