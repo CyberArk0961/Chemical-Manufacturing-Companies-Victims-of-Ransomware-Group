@@ -1,13 +1,58 @@
 {
- "last_updated": "2026-12-08T05:27:32.786Z",
+ "last_updated": "2026-12-08T17:13:08.095Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1748,
+ "count": 1750,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 156,
+ "chemical_matches": 155,
  "victims": [
+  {
+   "victim": "SAATI Deutschland GmbH",
+   "group": "payload",
+   "discovered": "2026-12-08T06:45:06.267372+00:00",
+   "attackdate": "2026-12-08T06:44:27.297021+00:00",
+   "country": "DE",
+   "activity": "Manufacturing",
+   "website": "saati.com",
+   "description": "SAATI Deutschland GmbH is a German manufacturing company and part of the Italian SAATI Group, specializing in the production of high-tech technical fabrics, synthetic meshes, and filtration materials for industrial applications.",
+   "permalink": "https://www.ransomware.live/id/U0FBVEkgRGV1dHNjaGxhbmQgR21iSEBwYXlsb2Fk",
+   "press": "",
+   "infostealer": true,
+   "id": "U0FBVEkgRGV1dHNjaGxhbmQgR21iSEBwYXlsb2Fk",
+   "chemical": false
+  },
+  {
+   "victim": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG",
+   "group": "payload",
+   "discovered": "2026-12-08T06:43:11.772285+00:00",
+   "attackdate": "2026-12-08T06:42:06.084907+00:00",
+   "country": "DE",
+   "activity": "Manufacturing",
+   "website": "haecker-plan.de",
+   "description": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG is a German engineering and planning company specializing in the design, technical consulting, inspection, and implementation of elevator and vertical transportation systems, including projects for Deutsche Bahn (German Railways). The company is based in Weingarten, Germany.",
+   "permalink": "https://www.ransomware.live/id/SMOkY2tlciBQbGFudW5nc2LDvHJvIGbDvHIgQXVmenVncy0gdW5kIEbDtnJkZXJ0ZWNobmlrIEdtYkggJiBDby4gS0dAcGF5bG9hZA",
+   "press": "",
+   "infostealer": false,
+   "id": "SMOkY2tlciBQbGFudW5nc2LDvHJvIGbDvHIgQXVmenVncy0gdW5kIEbDtnJkZXJ0ZWNobmlrIEdtYkggJiBDby4gS0dAcGF5bG9hZA",
+   "chemical": false
+  },
+  {
+   "victim": "SPG International, LLC",
+   "group": "SilentVault",
+   "discovered": "2026-12-08T05:58:35.743304+00:00",
+   "attackdate": "2026-11-16T00:00:00+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "spgusa.com",
+   "description": "Sector: Manufacturing\r\nRevenue: $56.0M\r\nEmployees: 203\r\nStatus: PROOFS\r\nDeadline: 2026-12-15T05:00:00+00:00",
+   "permalink": "https://www.ransomware.live/id/U1BHIEludGVybmF0aW9uYWwsIExMQ0BTaWxlbnRWYXVsdA",
+   "press": "",
+   "infostealer": false,
+   "id": "U1BHIEludGVybmF0aW9uYWwsIExMQ0BTaWxlbnRWYXVsdA",
+   "chemical": false
+  },
   {
    "victim": "ExxonMobil",
    "group": "Whitearmor",
@@ -15,11 +60,11 @@
    "attackdate": "2026-12-08T01:24:00+00:00",
    "country": "US",
    "activity": "Energy & Utilities",
-   "website": "",
+   "website": "exxonmobil.com",
    "description": "ExxonMobil is the largest Western oil supermajor, an American multinational spanning upstream exploration (Guyana, Permian), refining, chemicals, and low-carbon ventures, operating on six continents. Descended from Rockefeller's Standard Oil. Annual revenue: $332.2 billion (2025), net income $28.8 billion.\n\nWe hold ExxonMobil's 3,024 contactable personnel and 27,290 identities including their Terminal Fast Pass directory, landowner records with addresses and GPS, 220,723 procurement records, supplier networks, executive rosters, and 164GB of corporate data.\n\nOur demand is $10,000,000 in BTC/XM",
    "permalink": "https://www.ransomware.live/id/RXh4b25Nb2JpbEBXaGl0ZWFybW9y",
    "press": "",
-   "infostealer": false,
+   "infostealer": true,
    "id": "RXh4b25Nb2JpbEBXaGl0ZWFybW9y",
    "chemical": true
   },
@@ -142,21 +187,6 @@
    "infostealer": false,
    "id": "VHJpYW5nbGUgSW5kdXN0cmllc0BxaWxpbg",
    "chemical": false
-  },
-  {
-   "victim": "L",
-   "group": "incransom",
-   "discovered": "2026-12-06T12:31:34.530931+00:00",
-   "attackdate": "2026-12-06T12:00:00+00:00",
-   "country": "US",
-   "activity": "Not Found",
-   "website": "",
-   "description": "Vanaire specializes in designing, manufacturing, and installing air pollution control solutions, including fume scrubbers and ventilation equipment. Their products cater to various industries such as chemical manufacturing, pharmaceuticals, food processing, and municipal wastewater treatment. The company offers a range of services including engineering, installation, maintenance, and custom fabrication to meet the specific needs of their clients. With over 20 years of experience, Vanaire is committed to providing high-quality, environmentally conscious solutions that ensure safe and breathable",
-   "permalink": "https://www.ransomware.live/id/TEBpbmNyYW5zb20",
-   "press": "",
-   "infostealer": false,
-   "id": "TEBpbmNyYW5zb20",
-   "chemical": true
   },
   {
    "victim": "Mudajaya Group Berhad",
