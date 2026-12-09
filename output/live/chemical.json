@@ -1,13 +1,43 @@
 {
- "last_updated": "2026-12-09T02:41:33.347Z",
+ "last_updated": "2026-12-09T15:33:30.617Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1751,
+ "count": 1753,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 155,
+ "chemical_matches": 156,
  "victims": [
+  {
+   "victim": "Enjo.ai",
+   "group": "azur",
+   "discovered": "2026-12-09T15:01:56.273692+00:00",
+   "attackdate": "2026-12-09T15:01:55.121310+00:00",
+   "country": "US",
+   "activity": "Technology",
+   "website": "enjo.ai",
+   "description": "Status: for-sale | Data size: 800GB\nenjo.ai (Troopr Labs)\n- Customer PII: MongoDB dumps (trooprBot + troopr DBs) — users with email + Slack ID + team ID (~30 collections), 3,448 bcrypt password hashes + emails + 193 Slack tokens + Google/Jira OAuth tokens, unencrypted inbound customer emails, ~300 GB of profile pictures\n- Payment/billing data: ERPNext Customer DocType schema (Frappe/ERPNext billing platform confirmed)\n- Database: 222 GiB of MongoDB backups\n- AWS access: full S3 dump\n- CI/CD secrets: AWS s3user key + CloudFront distribution ID + GitHub token etc...\nEnjo.ai (enjo.ai), developed ",
+   "permalink": "https://www.ransomware.live/id/RW5qby5haUBhenVy",
+   "press": "",
+   "infostealer": false,
+   "id": "RW5qby5haUBhenVy",
+   "chemical": true
+  },
+  {
+   "victim": "Murray Construction",
+   "group": "aurora",
+   "discovered": "2026-12-09T08:58:52.214374+00:00",
+   "attackdate": "2026-12-09T00:00:00+00:00",
+   "country": "",
+   "activity": "Manufacturing",
+   "website": "Murray Construction",
+   "description": "[construction] Murray Construction (MBC) — a Birmingham, Alabama commercial general contractor founded in 2006.\nThe  dataset spans the entire business: Sage 300 CRE accounting (general ledger, AP/AR, job cost), Aatrix payroll tax forms 2015–2024 (W-2/W-2c and 1099s with SSNs and wages), direct-deposit bank data, ServisFirst Bank statements for three accounts through June 2026, 12 years of bid-estimate databases, 49 GB of UAB healthcare-facility project records, 65 Outlook PST archives including 20 years of executive correspondence and litigation disputes, the HR file room (OSHA injury logs, wo",
+   "permalink": "https://www.ransomware.live/id/TXVycmF5IENvbnN0cnVjdGlvbkBhdXJvcmE",
+   "press": "",
+   "infostealer": false,
+   "id": "TXVycmF5IENvbnN0cnVjdGlvbkBhdXJvcmE",
+   "chemical": false
+  },
   {
    "victim": "Nhôm An Lập Phát",
    "group": "Aoqin",
