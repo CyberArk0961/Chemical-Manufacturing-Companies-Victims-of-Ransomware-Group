@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-08T17:13:08.095Z",
+ "last_updated": "2026-12-09T02:41:33.347Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1750,
+ "count": 1751,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 155,
  "victims": [
+  {
+   "victim": "Nhôm An Lập Phát",
+   "group": "Aoqin",
+   "discovered": "2026-12-08T17:20:32.240897+00:00",
+   "attackdate": "2026-12-08T17:20:16.685037+00:00",
+   "country": "VN",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Nhôm An Lập Phát is a leading Vietnamese brand specializing in multi-functional aluminum solutions for residential and commercial applications. The company offers a range of aluminum profiles, including popular systems like DT55, 700, and 1000, known for their modern designs and versatility. Their products are widely used in high-end projects such as luxury apartments, hotels, and hospitals across Vietnam. An Lập Phát is committed to delivering high-quality, internationally certified solutions tailored to the needs of architects and builders. Status: Not paid. Data publication: 2026-12-15 16:5",
+   "permalink": "https://www.ransomware.live/id/TmjDtG0gQW4gTOG6rXAgUGjDoXRAQW9xaW4",
+   "press": "",
+   "infostealer": false,
+   "id": "TmjDtG0gQW4gTOG6rXAgUGjDoXRAQW9xaW4",
+   "chemical": false
+  },
   {
    "victim": "SAATI Deutschland GmbH",
    "group": "payload",
@@ -4887,7 +4902,7 @@
    "victim": "neweramachines.com",
    "group": "lockbit5",
    "discovered": "2026-10-15T16:06:43.781520+00:00",
-   "attackdate": "2026-10-15T14:31:00+00:00",
+   "attackdate": "2026-09-24T00:00:00+00:00",
    "country": "US",
    "activity": "Manufacturing",
    "website": "neweramachines.com",
@@ -4902,7 +4917,7 @@
    "victim": "grupoabg.com",
    "group": "lockbit5",
    "discovered": "2026-10-15T16:04:44.914875+00:00",
-   "attackdate": "2026-10-15T14:32:00+00:00",
+   "attackdate": "2026-10-01T00:00:00+00:00",
    "country": "MX",
    "activity": "Manufacturing",
    "website": "grupoabg.com",
