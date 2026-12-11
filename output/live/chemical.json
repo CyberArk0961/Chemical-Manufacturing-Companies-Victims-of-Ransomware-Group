@@ -1,12 +1,12 @@
 {
- "last_updated": "2026-12-10T22:52:47.384Z",
+ "last_updated": "2026-12-11T12:03:50.528Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1767,
+ "count": 1766,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 156,
+ "chemical_matches": 155,
  "victims": [
   {
    "victim": "Ningbo Boway Alloy Material",
@@ -172,21 +172,6 @@
    "infostealer": true,
    "id": "UFQuIFJveWFsIFN1dGFuIEFndW5nQE9yb3Zh",
    "chemical": false
-  },
-  {
-   "victim": "Bio Security",
-   "group": "genesis",
-   "discovered": "2026-12-10T00:06:57.380283+00:00",
-   "attackdate": "2026-12-09T00:00:00+00:00",
-   "country": "US",
-   "activity": "Healthcare",
-   "website": "biosecuritytechnology.com",
-   "description": "Provides chemical-free disinfection systems.",
-   "permalink": "https://www.ransomware.live/id/QmlvIFNlY3VyaXR5QGdlbmVzaXM",
-   "press": "",
-   "infostealer": false,
-   "id": "QmlvIFNlY3VyaXR5QGdlbmVzaXM",
-   "chemical": true
   },
   {
    "victim": "hauglandgruppen.no",
