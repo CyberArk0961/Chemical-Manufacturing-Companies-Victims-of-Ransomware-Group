@@ -1,13 +1,43 @@
 {
- "last_updated": "2026-12-14T01:23:17.178Z",
+ "last_updated": "2026-12-14T16:23:42.212Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1790,
+ "count": 1792,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 157,
  "victims": [
+  {
+   "victim": "Construction and Restoration",
+   "group": "akira",
+   "discovered": "2026-12-14T13:29:36.630822+00:00",
+   "attackdate": "2026-12-14T00:00:00+00:00",
+   "country": "",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Guain Costruzioni e Restauri sas is based in San Biagio di Callalta in the province of Treviso.\nOver the course of its more than 50 years of local business as a construction company focused \non residential renovations, it has specialized in the restoration and structural consolidation \nof historic buildings and large residential complexes such as condominiums, ensuring both minor\nand major maintenance.\n\nWe are going to upload company data soon. You will find financial data (audit, payment details,\nfinancial reports).\n",
+   "permalink": "https://www.ransomware.live/id/Q29uc3RydWN0aW9uIGFuZCBSZXN0b3JhdGlvbkBha2lyYQ",
+   "press": "",
+   "infostealer": false,
+   "id": "Q29uc3RydWN0aW9uIGFuZCBSZXN0b3JhdGlvbkBha2lyYQ",
+   "chemical": false
+  },
+  {
+   "victim": "Chamberlain Companies",
+   "group": "akira",
+   "discovered": "2026-12-14T13:28:56.642740+00:00",
+   "attackdate": "2026-12-14T00:00:00+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Chamberlain Companies, Inc. is a full service millwork firm, with state of the art equipment an\nd facilities.\n\nWe are going to upload company data soon. You will find financial data (audit, payment details,\nfinancial reports, invoices), employees and customers information, a bit of personal files and \ncustomers data.\n",
+   "permalink": "https://www.ransomware.live/id/Q2hhbWJlcmxhaW4gQ29tcGFuaWVzQGFraXJh",
+   "press": "",
+   "infostealer": false,
+   "id": "Q2hhbWJlcmxhaW4gQ29tcGFuaWVzQGFraXJh",
+   "chemical": false
+  },
   {
    "victim": "Midea",
    "group": "Whitearmor",
@@ -1350,7 +1380,7 @@
    "attackdate": "2026-12-01T14:50:59.650878+00:00",
    "country": "MY",
    "activity": "Manufacturing",
-   "website": "",
+   "website": "mandom.com.my",
    "description": "Mandom (Malaysia) Sdn. Bhd. is a prominent Malaysian-based marketing and distribution subsidiary of the Japanese cosmetics manufacturer Mandom Corporation . Incorporated in May 1985 and headquartered in Petaling Jaya, Selangor, the company specialises in the sale and distribution of fast-moving consumer goods (FMCG), particularly personal care items, toiletries, skincare, and cosmetics. It is widely recognised in the Malaysian market for managing flagship brands such as GATSBY, Bifesta, and Pixy. Operating as a private company limited by shares, it serves as a key regional hub for Mandom's Sou",
    "permalink": "https://www.ransomware.live/id/TWFuZG9tIChNYWxheXNpYSkgU2RuLiBCaGRARGVhZGxvY2s",
    "press": "",
