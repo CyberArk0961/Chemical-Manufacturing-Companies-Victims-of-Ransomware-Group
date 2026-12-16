@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-16T17:37:48.785Z",
+ "last_updated": "2026-12-16T23:35:41.911Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1805,
+ "count": 1806,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 156,
+ "chemical_matches": 157,
  "victims": [
+  {
+   "victim": "Hospital Santa Teresinha",
+   "group": "Memory Hole",
+   "discovered": "2026-12-16T17:32:50.657066+00:00",
+   "attackdate": "2026-12-16T17:32:36.972981+00:00",
+   "country": "BR",
+   "activity": "Healthcare",
+   "website": "hospitalsantateresinha.org.br",
+   "description": "The Associação Beneficente Santa Teresinha, operating under the name Hospital Santa Teresinha, is a typical regional charitable (\"philanthropic\") hospital that primarily serves SUS patients (Brazil's Unified Health System). Based on public contracts, its annual revenue is estimated to be in the range of several million reais (approximately R$ 5–6+ million per year from government agreements).\nTags: hospital.\nStatus: Pending release on 2026-12-18 00:00 UTC.",
+   "permalink": "https://www.ransomware.live/id/SG9zcGl0YWwgU2FudGEgVGVyZXNpbmhhQE1lbW9yeSBIb2xl",
+   "press": "",
+   "infostealer": true,
+   "id": "SG9zcGl0YWwgU2FudGEgVGVyZXNpbmhhQE1lbW9yeSBIb2xl",
+   "chemical": true
+  },
   {
    "victim": "ALI & SONS HOLDING",
    "group": "Sanguis",
