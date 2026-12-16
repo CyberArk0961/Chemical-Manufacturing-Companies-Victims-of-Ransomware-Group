@@ -1,13 +1,43 @@
 {
- "last_updated": "2026-12-16T06:35:27.398Z",
+ "last_updated": "2026-12-16T17:37:48.785Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1803,
+ "count": 1805,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 156,
  "victims": [
+  {
+   "victim": "ALI & SONS HOLDING",
+   "group": "Sanguis",
+   "discovered": "2026-12-16T13:57:55.196643+00:00",
+   "attackdate": "2026-12-16T08:00:00+00:00",
+   "country": "AE",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "CASE-08. We hold the Ali & Sons employee and HR system. 9,157 active employees (3,598 emails, 1,365 mobiles, 418 leadership titles), an Administrator JWT (zaheer.hussain@ali-sons.com / defaultPassword), chairman/MD tokens, and 57 reward invoices. The archive will be sold on Dec 26. Sector: Diversified / HR. Records: 10,841. Ransom ask: $200,000 (XMR). Status: open. Claimed data: employee master: 9,157 active employees (3,598 emails, 1,365 mobiles, 418 leadership titles); administrator JWT: zaheer.hussain@ali-sons.com / defaultPassword (role Administrator); chairman/MD tokens: abka@ali-sons.com",
+   "permalink": "https://www.ransomware.live/id/QUxJICYgU09OUyBIT0xESU5HQFNhbmd1aXM",
+   "press": "",
+   "infostealer": false,
+   "id": "QUxJICYgU09OUyBIT0xESU5HQFNhbmd1aXM",
+   "chemical": false
+  },
+  {
+   "victim": "C.R. Laurence Co., Inc.",
+   "group": "Vortex",
+   "discovered": "2026-12-16T07:01:24.759967+00:00",
+   "attackdate": "2026-12-16T07:01:08.396867+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Deadline: 2026-12-19T05:54:50Z",
+   "permalink": "https://www.ransomware.live/id/Qy5SLiBMYXVyZW5jZSBDby4sIEluYy5AVm9ydGV4",
+   "press": "",
+   "infostealer": false,
+   "id": "Qy5SLiBMYXVyZW5jZSBDby4sIEluYy5AVm9ydGV4",
+   "chemical": false
+  },
   {
    "victim": "Grupo Prilux",
    "group": "Aoqin",
