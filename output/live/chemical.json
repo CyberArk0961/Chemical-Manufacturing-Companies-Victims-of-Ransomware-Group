@@ -1,12 +1,12 @@
 {
- "last_updated": "2026-12-18T05:58:32.888Z",
+ "last_updated": "2026-12-18T12:52:29.295Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1824,
+ "count": 1823,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 162,
+ "chemical_matches": 161,
  "victims": [
   {
    "victim": "Pepsi-Cola Products Philippines, Inc. (PCPPI)",
@@ -232,21 +232,6 @@
    "infostealer": true,
    "id": "Q09TRU5USU5PQHRoZWdlbnRsZW1lbg",
    "chemical": false
-  },
-  {
-   "victim": "ABIOMED",
-   "group": "thegentlemen",
-   "discovered": "2026-12-17T00:41:56.316912+00:00",
-   "attackdate": "2026-12-15T00:27:09+00:00",
-   "country": "US",
-   "activity": "Healthcare",
-   "website": "abiomed.com",
-   "description": "abiomed.com Revenue $250.7 Million We have taken critical, 516GB DATA. Abiomed, founded in 1981 in Danvers, Massachusetts and bought by Johnson & Johnson for $16.6 billion in December 2022, runs as J&J MedTech's Heart Recovery unit under president Devi Govender, with Impella inventor Thorsten Siess as CTO. Impella, the only FDA-approved percutaneous heart pump, has treated 450,000+ patients at 1,100+ centers and is in 18 clinical guidelines. The 1,252-patient PROTECT IV readout in 2027 is the catalyst, with Impella ECP (9Fr expandable pump) awaiting FDA approval. Two Class I recalls hit in 202",
-   "permalink": "https://www.ransomware.live/id/QUJJT01FREB0aGVnZW50bGVtZW4",
-   "press": "",
-   "infostealer": true,
-   "id": "QUJJT01FREB0aGVnZW50bGVtZW4",
-   "chemical": true
   },
   {
    "victim": "National Chimney",
