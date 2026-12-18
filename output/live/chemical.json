@@ -1,12 +1,12 @@
 {
- "last_updated": "2026-12-18T12:52:29.295Z",
+ "last_updated": "2026-12-18T18:09:34.909Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1823,
+ "count": 1822,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 161,
+ "chemical_matches": 160,
  "victims": [
   {
    "victim": "Pepsi-Cola Products Philippines, Inc. (PCPPI)",
@@ -202,21 +202,6 @@
    "infostealer": true,
    "id": "Q09QQUdAdGhlZ2VudGxlbWVu",
    "chemical": false
-  },
-  {
-   "victim": "Lackas",
-   "group": "thegentlemen",
-   "discovered": "2026-12-17T00:43:19.573916+00:00",
-   "attackdate": "2026-12-14T15:11:32+00:00",
-   "country": "DE",
-   "activity": "Not Found",
-   "website": "lackas.de",
-   "description": "lackas.de Lackas Rhein-Ruhr GmbH, HRB 25933 Amtsgericht Duisburg, entered November 2013 with €100,000 capital, Rudolf-Diesel-Straße 48-50, Wesel; 99% GILB Holding AG (Zug), 1% Carlo Lackas, also managing director. Founded 1962 by Karl-Heinz Lackas in Duisburg, Toyota dealer since 1972, Lexus since 1997, owned by sons Carlo and André Lackas since 1991. Sells Toyota, Lexus, Suzuki, Fiat Professional and Isuzu D-Max (2026) from Wesel, Dinslaken and Duisburg, with own workshops, paint and body shops. Auto Lackas GmbH (HRB 9756) went insolvent in January 2017 over a €2.4m back-tax demand from the f",
-   "permalink": "https://www.ransomware.live/id/TGFja2FzQHRoZWdlbnRsZW1lbg",
-   "press": "",
-   "infostealer": true,
-   "id": "TGFja2FzQHRoZWdlbnRsZW1lbg",
-   "chemical": true
   },
   {
    "victim": "COSENTINO",
