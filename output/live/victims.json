@@ -1,8 +1,64 @@
 {
- "last_updated": "2026-12-18T18:09:34.886Z",
+ "last_updated": "2026-12-18T22:02:57.072Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "AidKit",
+   "group": "rhysida",
+   "discovered": "2026-12-18T21:17:30.423141+00:00",
+   "attackdate": "2026-12-18T21:17:16.636525+00:00",
+   "country": "",
+   "activity": "Healthcare",
+   "website": "",
+   "description": "AidKit Profiles of 38,704 applicants: name, date of birth, full address, phone, e-mail,income band, race, ethnicity, pregnancy status and due date. applicantinfo holdsabout 80 million key-value rows, up to 1,552 keys per person.USD 105,349,472 paid out in 87,496 grants across 33 programmes.Medical documents of pregnant applicants: 1,949 S3 links (ultrasounds, physiciannotes)96,490 US Bank card events: cardholder name, home address,64,273 calls and 770 MB of call recordings with applicants888,620 rows of applicant conversations with an AI assistant in production and570,790 in the test database.",
+   "permalink": "https://www.ransomware.live/id/QWlkS2l0QHJoeXNpZGE",
+   "press": "",
+   "infostealer": false,
+   "id": "QWlkS2l0QHJoeXNpZGE"
+  },
+  {
+   "victim": "Levitt-Safety",
+   "group": "rhysida",
+   "discovered": "2026-12-18T21:16:57.678532+00:00",
+   "attackdate": "2026-12-18T21:16:30.513053+00:00",
+   "country": "CA",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Levitt-Safety 218,954 files, 1,030.8 GB63 department shares (HR, Accounting, Audit, Bids & Tenders,Quality Assurance, Service Record Keeping, Fort McMurray, etc.);IT_Folder: passwords, licences, policies, drivers;~500 employee files: SIN, date of birth, home address, banking details,salary, disciplinary records.Separate folder 'Employee Files - Medical (Restricted)': medical notes,surgeries, restrictions.Full staff directory    More",
+   "permalink": "https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh",
+   "press": "",
+   "infostealer": false,
+   "id": "TGV2aXR0LVNhZmV0eUByaHlzaWRh"
+  },
+  {
+   "victim": "Carlsberg Polska",
+   "group": "Alduin",
+   "discovered": "2026-12-18T20:50:45.703168+00:00",
+   "attackdate": "2026-12-18T00:00:00+00:00",
+   "country": "PL",
+   "activity": "Hospitality",
+   "website": "",
+   "description": "Carlsberg Polska, a Polish company specializing in the production and marketing of beer, reportedly had a leaked 78,577 KB JSONL file containing B2B customers data, including names and surnames, email addresses and phone numbers, commercial and administrative information (customer ID, ERP code, tax identification number), company-related information (organization name), and postal addresses (street, building number, postal code, city, and country). | Records: 222K | Status: Pending release",
+   "permalink": "https://www.ransomware.live/id/Q2FybHNiZXJnIFBvbHNrYUBBbGR1aW4",
+   "press": "",
+   "infostealer": false,
+   "id": "Q2FybHNiZXJnIFBvbHNrYUBBbGR1aW4"
+  },
+  {
+   "victim": "Chiomenti",
+   "group": "2027 Dataleaks",
+   "discovered": "2026-12-18T20:50:22.105498+00:00",
+   "attackdate": "2026-12-18T20:50:07.492989+00:00",
+   "country": "IT",
+   "activity": "Professional Services",
+   "website": "",
+   "description": "Chiomenti’s archive exposes a live acquisition machine: shopping-centre sale drafts, transitional handover requirements, tenant-contract reviews and tax analysis moving through legal and commercial workstreams into December 2026.\n\nThe deal papers show how ownership and operations would change hands. Drafts cover business and property leases, financing security, closing conditions and a transitional-services plan requiring key staff, emergency cover, document transfer and operational continuity at the centres.\n\nTenant workbooks compare maintenance responsibilities and depreciation treatment acr",
+   "permalink": "https://www.ransomware.live/id/Q2hpb21lbnRpQDIwMjcgRGF0YWxlYWtz",
+   "press": "",
+   "infostealer": false,
+   "id": "Q2hpb21lbnRpQDIwMjcgRGF0YWxlYWtz"
+  },
   {
    "victim": "City And County Of Honolulu",
    "group": "Shiba",
@@ -1346,62 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "Q2F0YWx5c3QgTWVkVGVjaEBWb3J0ZXg"
-  },
-  {
-   "victim": "Grifols",
-   "group": "Vortex",
-   "discovered": "2026-12-17T02:28:03.329510+00:00",
-   "attackdate": "2026-12-17T02:27:47.427684+00:00",
-   "country": "ES",
-   "activity": "Healthcare",
-   "website": "",
-   "description": "Deadline: 2026-12-20T02:00:06Z",
-   "permalink": "https://www.ransomware.live/id/R3JpZm9sc0BWb3J0ZXg",
-   "press": "",
-   "infostealer": false,
-   "id": "R3JpZm9sc0BWb3J0ZXg"
-  },
-  {
-   "victim": "InterCity Agency",
-   "group": "genesis",
-   "discovered": "2026-12-17T01:47:43.855911+00:00",
-   "attackdate": "2026-12-09T00:00:00+00:00",
-   "country": "US",
-   "activity": "Transportation",
-   "website": "intercity-agency.com",
-   "description": "Insurance Brokerage & Risk Management",
-   "permalink": "https://www.ransomware.live/id/SW50ZXJDaXR5IEFnZW5jeUBnZW5lc2lz",
-   "press": "",
-   "infostealer": false,
-   "id": "SW50ZXJDaXR5IEFnZW5jeUBnZW5lc2lz"
-  },
-  {
-   "victim": "COPAG",
-   "group": "thegentlemen",
-   "discovered": "2026-12-17T00:43:40.505034+00:00",
-   "attackdate": "2026-12-12T14:10:21+00:00",
-   "country": "MA",
-   "activity": "Manufacturing",
-   "website": "copag.ma",
-   "description": "copag.ma COPAG groups 24,000 farmers into 72 member cooperatives around Taroudant, Morocco, and turned 9.13 billion dirhams of revenue in 2025, up 12.15 percent and 27th in the national ranking.The Jaouda brand covers pasteurised and UHT milk, yogurt, cheese and juice, while Jayda handles red meat and COPAG Delight exports citrus and early produce.Milk collection exceeds 1.2 million litres a day from more than 102,000 cows, with 314 collection centres, over 700 refrigerated trucks and 46,000 sales points.President Moulay M'hamed Loultiti co-founded the cooperative in 1987 and Mounir Arous runs",
-   "permalink": "https://www.ransomware.live/id/Q09QQUdAdGhlZ2VudGxlbWVu",
-   "press": "",
-   "infostealer": true,
-   "id": "Q09QQUdAdGhlZ2VudGxlbWVu"
-  },
-  {
-   "victim": "Pentiuk Couvreur Kobiljak P C",
-   "group": "thegentlemen",
-   "discovered": "2026-12-17T00:43:37.116395+00:00",
-   "attackdate": "2026-12-14T12:17:34+00:00",
-   "country": "US",
-   "activity": "Professional Services",
-   "website": "pck-law.com",
-   "description": "pck-law.com MORE THAN 600 GB OF DATA WAS TAKEN. Pentiuk, Couvreur & Kobiljak, P.C. is a law firm registered in Michigan in 1993 (ID 800972858), based in the Edelson Building in Wyandotte with a second office at 180 West Washington Street in Chicago; the practice dates to 1989, when Randall Pentiuk left Logan Huchla Wycoff & Pentiuk. Pentiuk, licensed since 1981, is managing shareholder and also vice president of the National Association of Housing Cooperatives, Michigan vice president of the Midwest Association of Housing Cooperatives and chairman of the Detroit Rescue Mission Ministries board",
-   "permalink": "https://www.ransomware.live/id/UGVudGl1ayBDb3V2cmV1ciBLb2JpbGphayBQIENAdGhlZ2VudGxlbWVu",
-   "press": "",
-   "infostealer": false,
-   "id": "UGVudGl1ayBDb3V2cmV1ciBLb2JpbGphayBQIENAdGhlZ2VudGxlbWVu"
   }
  ]
 }
