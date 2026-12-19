@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-19T17:41:41.428Z",
+ "last_updated": "2026-12-19T20:34:06.368Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1824,
+ "count": 1825,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 159,
  "victims": [
+  {
+   "victim": "Towa Elex Co., Ltd.",
+   "group": "blacknevas",
+   "discovered": "2026-12-19T20:19:56.370488+00:00",
+   "attackdate": "2026-11-10T11:43:33+00:00",
+   "country": "JP",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "The company serves as a specialized technical trading partner for the Hitachi Group. It supplies and maintains equipment for the nuclear and thermal power sectors, industrial cables, and construction machinery, while also developing services that utilize commercial drones.Data leak: 200,000+ docs,pdf,xls, plans, pst files, confidential and secret docs, copies of top management desktops + management full pst files with full emails base.",
+   "permalink": "https://www.ransomware.live/id/VG93YSBFbGV4IENvLiwgTHRkLkBibGFja25ldmFz",
+   "press": "",
+   "infostealer": false,
+   "id": "VG93YSBFbGV4IENvLiwgTHRkLkBibGFja25ldmFz",
+   "chemical": false
+  },
   {
    "victim": "Industrial Louvers, Inc.",
    "group": "Barracuda",
