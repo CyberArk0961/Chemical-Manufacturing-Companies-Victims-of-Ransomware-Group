@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-19T06:59:56.266Z",
+ "last_updated": "2026-12-19T13:16:00.645Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1822,
+ "count": 1823,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 159,
  "victims": [
+  {
+   "victim": "SolidCAM",
+   "group": "metaencryptor",
+   "discovered": "2026-12-19T12:11:27.620570+00:00",
+   "attackdate": "2026-12-15T00:00:00+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "SolidCAM delivers CAM software for CNC machining in one integrated system built to support faster programming and more consistent output.\n\nRevenue: $52.5M",
+   "permalink": "https://www.ransomware.live/id/U29saWRDQU1AbWV0YWVuY3J5cHRvcg",
+   "press": "",
+   "infostealer": false,
+   "id": "U29saWRDQU1AbWV0YWVuY3J5cHRvcg",
+   "chemical": false
+  },
   {
    "victim": "Banlaw.com",
    "group": "EndZone",
