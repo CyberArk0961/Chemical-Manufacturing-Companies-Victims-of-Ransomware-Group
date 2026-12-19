@@ -1,7 +1,7 @@
 {
- "last_updated": "2026-12-19T13:16:00.645Z",
+ "last_updated": "2026-12-19T17:41:41.428Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1823,
+ "count": 1824,
  "months": 12,
  "sectors": [
   "Manufacturing"
@@ -9,17 +9,32 @@
  "chemical_matches": 159,
  "victims": [
   {
+   "victim": "Industrial Louvers, Inc.",
+   "group": "Barracuda",
+   "discovered": "2026-12-19T13:20:46.434247+00:00",
+   "attackdate": "2026-12-19T13:20:32.238516+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Industrial Louvers, Inc. is an American manufacturer specializing in custom architectural metal products for commercial construction.\nIts products include:\nArchitectural louvers and vents\nDecorative metal grilles\nEquipment screens\nSunshades and sun-control devices\nColumn covers\nCustom architectural metal products\n\nThe company describes itself as woman-owned and operated. Its products are manufactured and finished at its facility in Minnesota.\nTarget website: https://www.industriallouvers.com/\nFiles list on storage: louvers.txt\n615,557 Files leaked. | Status: selling | $200,000",
+   "permalink": "https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ",
+   "press": "",
+   "infostealer": false,
+   "id": "SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ",
+   "chemical": false
+  },
+  {
    "victim": "SolidCAM",
    "group": "metaencryptor",
    "discovered": "2026-12-19T12:11:27.620570+00:00",
    "attackdate": "2026-12-15T00:00:00+00:00",
    "country": "US",
    "activity": "Manufacturing",
-   "website": "",
+   "website": "solidcam.com",
    "description": "SolidCAM delivers CAM software for CNC machining in one integrated system built to support faster programming and more consistent output.\n\nRevenue: $52.5M",
    "permalink": "https://www.ransomware.live/id/U29saWRDQU1AbWV0YWVuY3J5cHRvcg",
    "press": "",
-   "infostealer": false,
+   "infostealer": true,
    "id": "U29saWRDQU1AbWV0YWVuY3J5cHRvcg",
    "chemical": false
   },

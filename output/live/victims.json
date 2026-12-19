@@ -1,8 +1,50 @@
 {
- "last_updated": "2026-12-19T13:16:00.631Z",
+ "last_updated": "2026-12-19T17:41:41.401Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "Cens",
+   "group": "ven0m",
+   "discovered": "2026-12-19T15:13:53.268569+00:00",
+   "attackdate": "2026-12-19T15:13:52.708984+00:00",
+   "country": "CH",
+   "activity": "Not Found",
+   "website": "cense.com",
+   "description": "Sector: Cantonal Site | Status: FULL | Data size: 1 GB\nMore details about this listing will be provided shortly.",
+   "permalink": "https://www.ransomware.live/id/Q2Vuc0B2ZW4wbQ",
+   "press": "",
+   "infostealer": false,
+   "id": "Q2Vuc0B2ZW4wbQ"
+  },
+  {
+   "victim": "Industrial Louvers, Inc.",
+   "group": "Barracuda",
+   "discovered": "2026-12-19T13:20:46.434247+00:00",
+   "attackdate": "2026-12-19T13:20:32.238516+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Industrial Louvers, Inc. is an American manufacturer specializing in custom architectural metal products for commercial construction.\nIts products include:\nArchitectural louvers and vents\nDecorative metal grilles\nEquipment screens\nSunshades and sun-control devices\nColumn covers\nCustom architectural metal products\n\nThe company describes itself as woman-owned and operated. Its products are manufactured and finished at its facility in Minnesota.\nTarget website: https://www.industriallouvers.com/\nFiles list on storage: louvers.txt\n615,557 Files leaked. | Status: selling | $200,000",
+   "permalink": "https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ",
+   "press": "",
+   "infostealer": false,
+   "id": "SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ"
+  },
+  {
+   "victim": "ExteNet Systems",
+   "group": "qilin",
+   "discovered": "2026-12-19T13:14:48.212016+00:00",
+   "attackdate": "2026-12-19T00:00:00+00:00",
+   "country": "US",
+   "activity": "Technology",
+   "website": "extenet.com",
+   "description": "N/A",
+   "permalink": "https://www.ransomware.live/id/RXh0ZU5ldCBTeXN0ZW1zQHFpbGlu",
+   "press": "",
+   "infostealer": false,
+   "id": "RXh0ZU5ldCBTeXN0ZW1zQHFpbGlu"
+  },
   {
    "victim": "Welgen One of Kentucky, LLC",
    "group": "metaencryptor",
@@ -10,11 +52,11 @@
    "attackdate": "2026-12-15T00:00:00+00:00",
    "country": "US",
    "activity": "Agriculture and Food Production",
-   "website": "",
+   "website": "welgenone.com",
    "description": "Welgen One’s digital health platform brings wellness services and connected technology together to support access, communication, patient engagement and program coordination.",
    "permalink": "https://www.ransomware.live/id/V2VsZ2VuIE9uZSBvZiBLZW50dWNreSwgTExDQG1ldGFlbmNyeXB0b3I",
    "press": "",
-   "infostealer": false,
+   "infostealer": true,
    "id": "V2VsZ2VuIE9uZSBvZiBLZW50dWNreSwgTExDQG1ldGFlbmNyeXB0b3I"
   },
   {
@@ -24,11 +66,11 @@
    "attackdate": "2026-12-15T00:00:00+00:00",
    "country": "US",
    "activity": "Manufacturing",
-   "website": "",
+   "website": "solidcam.com",
    "description": "SolidCAM delivers CAM software for CNC machining in one integrated system built to support faster programming and more consistent output.\n\nRevenue: $52.5M",
    "permalink": "https://www.ransomware.live/id/U29saWRDQU1AbWV0YWVuY3J5cHRvcg",
    "press": "",
-   "infostealer": false,
+   "infostealer": true,
    "id": "U29saWRDQU1AbWV0YWVuY3J5cHRvcg"
   },
   {
@@ -38,11 +80,11 @@
    "attackdate": "2026-12-18T00:00:00+00:00",
    "country": "GB",
    "activity": "Professional Services",
-   "website": "",
+   "website": "savills.com",
    "description": "Data size: 231 Gb\nRevenue: $3.4B",
    "permalink": "https://www.ransomware.live/id/U2F2aWxscyBQTENAbWV0YWVuY3J5cHRvcg",
    "press": "",
-   "infostealer": false,
+   "infostealer": true,
    "id": "U2F2aWxscyBQTENAbWV0YWVuY3J5cHRvcg"
   },
   {
@@ -142,20 +184,6 @@
    "press": "",
    "infostealer": false,
    "id": "VUNBIEdlbmVyYWwgSW5zdXJhbmNlIFNlcnZpY2VzLCBJbmMuQEVuZFpvbmU"
-  },
-  {
-   "victim": "Redacted",
-   "group": "Handsome Boy Hacking Club",
-   "discovered": "2026-12-19T00:24:18.189063+00:00",
-   "attackdate": "2026-12-19T00:23:59.168397+00:00",
-   "country": "",
-   "activity": "Not Found",
-   "website": "",
-   "description": "Redacted\nIndustry: Redacted\nStatus: Leaked",
-   "permalink": "https://www.ransomware.live/id/UmVkYWN0ZWRASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg",
-   "press": "",
-   "infostealer": false,
-   "id": "UmVkYWN0ZWRASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg"
   },
   {
    "victim": "MERCURY DRUG CORPORATION",
@@ -1374,34 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "SG9tZSBDZW50cmVATjBu"
-  },
-  {
-   "victim": "Sonepar",
-   "group": "N0n",
-   "discovered": "2026-12-17T09:26:46.326800+00:00",
-   "attackdate": "2026-12-10T08:57:40.459569+00:00",
-   "country": "FR",
-   "activity": "Retail & E-Commerce",
-   "website": "",
-   "description": "electrical distribution · France | A staff directory with names and email addresses for employees of a global electrical distribution group across 10 countries; storefront account censuses for 17 storefronts; a 105 GB semantic search index; 18 million catalog feed rows, 126,438 shopper queries and 31,062 live storefront search requests | [NOT PAID — EXPOSED]\n\nInitially listed anonymously by N0n as \"Company #365\" on 2026-12-10.",
-   "permalink": "https://www.ransomware.live/id/U29uZXBhckBOMG4",
-   "press": "",
-   "infostealer": false,
-   "id": "U29uZXBhckBOMG4"
-  },
-  {
-   "victim": "Harman International Industries, Incorporated",
-   "group": "N0n",
-   "discovered": "2026-12-17T09:26:10.148736+00:00",
-   "attackdate": "2026-12-10T08:57:02.218396+00:00",
-   "country": "US",
-   "activity": "Manufacturing",
-   "website": "",
-   "description": "connected car and audio technology · United States | The consumer records of a connected car and audio platform: a snapshot of 390,424 account records with 319,620 unique consumer email addresses, names, birth years and countries, plus password hashes; Vehicle telemetry archives naming multiple motor vehicle manufacturers, including head unit logs uploaded as recently as November 2024 and 414 vehicle identification numbers; Location histories: 696,876 GPS track records tied to consumer accounts; 81 employee accounts of the platform operator, 54 on the company email domain, with password hashes",
-   "permalink": "https://www.ransomware.live/id/SGFybWFuIEludGVybmF0aW9uYWwgSW5kdXN0cmllcywgSW5jb3Jwb3JhdGVkQE4wbg",
-   "press": "",
-   "infostealer": false,
-   "id": "SGFybWFuIEludGVybmF0aW9uYWwgSW5kdXN0cmllcywgSW5jb3Jwb3JhdGVkQE4wbg"
   }
  ]
 }
