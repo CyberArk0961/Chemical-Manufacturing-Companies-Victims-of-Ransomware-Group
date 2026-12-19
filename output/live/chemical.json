@@ -1,12 +1,12 @@
 {
- "last_updated": "2026-12-18T22:02:57.090Z",
+ "last_updated": "2026-12-19T01:20:56.474Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1823,
+ "count": 1822,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 160,
+ "chemical_matches": 159,
  "victims": [
   {
    "victim": "Levitt-Safety",
@@ -121,7 +121,7 @@
    "country": "US",
    "activity": "Manufacturing",
    "website": "stanleyblackanddecker.com",
-   "description": "Status: Pending | Leak date: 2026-12-18 14:30 UTC\nStanley Black & Decker is the world's largest tool and outdoor equipment manufacturer (stanleyblackanddecker.com, $15.1B revenue)\nWe hold 972 GB of their data: approximately 7,200,000 support ticket records covering all brands including DEWALT, CRAFTSMAN, and BLACK+DECKER, 9,200,000 customer records with names, emails, phone numbers, home addresses, and more.\nA sample is available at:\nhttp://pgapyhd5dvytvaxjvfpjmzoroeha6j3h4jn6c67ssmwvqnl2lroubfad.onion/c7cqfY4AENFRRDCW/Stanley_Black_&_Decker_Sample.7z\nPublication deadline:\n2026-12-18 14:30 UTC",
+   "description": "Status: Published | Leak date: 2026-12-18\nStanley Black & Decker is the world's largest tool and outdoor equipment manufacturer (stanleyblackanddecker.com, $15.1B revenue)\nToday, we are leaking the following data:\n7,200,426 support ticket records from their global Zendesk platform covering all brands including DEWALT, CRAFTSMAN, and BLACK+DECKER, with customer intake forms containing names, emails, phone numbers, home addresses, product, order, and warranty details\n9,220,437 customer records with names, emails, phone numbers, home addresses, and more.",
    "permalink": "https://www.ransomware.live/id/U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl",
    "press": "",
    "infostealer": true,
@@ -186,21 +186,6 @@
    "press": "",
    "infostealer": true,
    "id": "KioqbGF3LmNvbUBFbmRab25l",
-   "chemical": true
-  },
-  {
-   "victim": "Catalyst MedTech",
-   "group": "Vortex",
-   "discovered": "2026-12-17T02:28:36.923779+00:00",
-   "attackdate": "2026-12-17T02:28:21.890594+00:00",
-   "country": "",
-   "activity": "Healthcare",
-   "website": "",
-   "description": "Deadline: 2026-12-20T02:00:06Z",
-   "permalink": "https://www.ransomware.live/id/Q2F0YWx5c3QgTWVkVGVjaEBWb3J0ZXg",
-   "press": "",
-   "infostealer": false,
-   "id": "Q2F0YWx5c3QgTWVkVGVjaEBWb3J0ZXg",
    "chemical": true
   },
   {
@@ -567,7 +552,7 @@
    "victim": "Maschek Automobile GmbH",
    "group": "play",
    "discovered": "2026-12-13T17:10:39.149956+00:00",
-   "attackdate": "2026-12-13T17:10:22.900597+00:00",
+   "attackdate": "2024-03-06T00:00:00+00:00",
    "country": "DE",
    "activity": "Manufacturing",
    "website": "www.maschek-automobile.de",

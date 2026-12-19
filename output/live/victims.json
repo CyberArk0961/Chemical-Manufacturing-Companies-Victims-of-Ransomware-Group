@@ -1,8 +1,36 @@
 {
- "last_updated": "2026-12-18T22:02:57.072Z",
+ "last_updated": "2026-12-19T01:20:56.450Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "Redacted",
+   "group": "Handsome Boy Hacking Club",
+   "discovered": "2026-12-19T00:24:18.189063+00:00",
+   "attackdate": "2026-12-19T00:23:59.168397+00:00",
+   "country": "",
+   "activity": "Not Found",
+   "website": "",
+   "description": "Redacted\nIndustry: Redacted\nStatus: Leaked",
+   "permalink": "https://www.ransomware.live/id/UmVkYWN0ZWRASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg",
+   "press": "",
+   "infostealer": false,
+   "id": "UmVkYWN0ZWRASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg"
+  },
+  {
+   "victim": "MERCURY DRUG CORPORATION",
+   "group": "Tempest",
+   "discovered": "2026-12-18T22:04:28.164690+00:00",
+   "attackdate": "2026-12-18T22:04:02.316090+00:00",
+   "country": "PH",
+   "activity": "Retail & E-Commerce",
+   "website": "",
+   "description": "TMPST-012. Philippine pharmacy giant's workforce dossier held — 14.7k employees, government IDs, and payroll. Complete export of the ePortal employee database of the Philippines' dominant drugstore chain: 14,675 fully-populated HR records with legal names, home addresses, birth dates, civil status, salary rates, and all four Philippine government identifiers (SSS, Pag-IBIG, TIN, PhilHealth) at 97–99.9% coverage — raw identity-theft material for nearly fifteen thousand named Filipinos. Also held: the full authentication table — 14,684 bcrypt password hashes keyed to employees' personal Gmail/Ya",
+   "permalink": "https://www.ransomware.live/id/TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q",
+   "press": "",
+   "infostealer": false,
+   "id": "TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q"
+  },
   {
    "victim": "AidKit",
    "group": "rhysida",
@@ -949,7 +977,7 @@
    "country": "US",
    "activity": "Manufacturing",
    "website": "stanleyblackanddecker.com",
-   "description": "Status: Pending | Leak date: 2026-12-18 14:30 UTC\nStanley Black & Decker is the world's largest tool and outdoor equipment manufacturer (stanleyblackanddecker.com, $15.1B revenue)\nWe hold 972 GB of their data: approximately 7,200,000 support ticket records covering all brands including DEWALT, CRAFTSMAN, and BLACK+DECKER, 9,200,000 customer records with names, emails, phone numbers, home addresses, and more.\nA sample is available at:\nhttp://pgapyhd5dvytvaxjvfpjmzoroeha6j3h4jn6c67ssmwvqnl2lroubfad.onion/c7cqfY4AENFRRDCW/Stanley_Black_&_Decker_Sample.7z\nPublication deadline:\n2026-12-18 14:30 UTC",
+   "description": "Status: Published | Leak date: 2026-12-18\nStanley Black & Decker is the world's largest tool and outdoor equipment manufacturer (stanleyblackanddecker.com, $15.1B revenue)\nToday, we are leaking the following data:\n7,200,426 support ticket records from their global Zendesk platform covering all brands including DEWALT, CRAFTSMAN, and BLACK+DECKER, with customer intake forms containing names, emails, phone numbers, home addresses, product, order, and warranty details\n9,220,437 customer records with names, emails, phone numbers, home addresses, and more.",
    "permalink": "https://www.ransomware.live/id/U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl",
    "press": "",
    "infostealer": true,
@@ -1374,34 +1402,6 @@
    "press": "",
    "infostealer": true,
    "id": "KioqbGF3LmNvbUBFbmRab25l"
-  },
-  {
-   "victim": "Chesterfield Township",
-   "group": "rhysida",
-   "discovered": "2026-12-17T06:09:09.670948+00:00",
-   "attackdate": "2026-12-17T06:08:54.892576+00:00",
-   "country": "",
-   "activity": "Government & Defense",
-   "website": "",
-   "description": "Chesterfield Township 19,863 PDFs: letters, applications, permits, court papers, scans3,376 DOCX, 1,161 DOC, 2,471 XLSX, 595 XLS, 116 PPTX - working documents1,794 images: scanned IDs, licences, birth certificates, photos1,166 unique Social Security numbers8 Outlook archives (PST): about 14,000 e-mails, 2005-20265 Exchange databasesOutlook messages, CSV registers (checks, ACH, Positive Pay)    More",
-   "permalink": "https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwQHJoeXNpZGE",
-   "press": "",
-   "infostealer": false,
-   "id": "Q2hlc3RlcmZpZWxkIFRvd25zaGlwQHJoeXNpZGE"
-  },
-  {
-   "victim": "Catalyst MedTech",
-   "group": "Vortex",
-   "discovered": "2026-12-17T02:28:36.923779+00:00",
-   "attackdate": "2026-12-17T02:28:21.890594+00:00",
-   "country": "",
-   "activity": "Healthcare",
-   "website": "",
-   "description": "Deadline: 2026-12-20T02:00:06Z",
-   "permalink": "https://www.ransomware.live/id/Q2F0YWx5c3QgTWVkVGVjaEBWb3J0ZXg",
-   "press": "",
-   "infostealer": false,
-   "id": "Q2F0YWx5c3QgTWVkVGVjaEBWb3J0ZXg"
   }
  ]
 }
