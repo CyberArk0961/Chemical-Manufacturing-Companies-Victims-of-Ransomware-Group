@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-19T20:34:06.368Z",
+ "last_updated": "2026-12-19T23:35:38.196Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1825,
+ "count": 1826,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 159,
+ "chemical_matches": 160,
  "victims": [
+  {
+   "victim": "Brady",
+   "group": "Shiba",
+   "discovered": "2026-12-19T22:27:06.273886+00:00",
+   "attackdate": "2026-12-19T22:27:05.290097+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "bradyid.com",
+   "description": "Brady Corporation, founded in 1914 and headquartered in Milwaukee, manufactures and supplies identification solutions, specialty materials, and workplace safety products globally. The company operates through two main segments: Identification Solutions and Workplace Safety. The Identification Solutions segment provides safety signs, pipe markers, labeling systems, spill control products, lockout/tagout devices, printing systems for product identification, and hand-held printers for wire identification. Their product line includes name tags, badges, access control software, patient tracking wri",
+   "permalink": "https://www.ransomware.live/id/QnJhZHlAU2hpYmE",
+   "press": "",
+   "infostealer": true,
+   "id": "QnJhZHlAU2hpYmE",
+   "chemical": true
+  },
   {
    "victim": "Towa Elex Co., Ltd.",
    "group": "blacknevas",
