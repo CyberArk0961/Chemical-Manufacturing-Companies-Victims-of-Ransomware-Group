@@ -1,8 +1,50 @@
 {
- "last_updated": "2026-12-19T01:20:56.450Z",
+ "last_updated": "2026-12-19T06:59:56.246Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "USPS — Sample Pack (10 datasets)",
+   "group": "TheCabal",
+   "discovered": "2026-12-19T04:02:11.375310+00:00",
+   "attackdate": "2026-12-19T00:00:00+00:00",
+   "country": "US",
+   "activity": "Government & Defense",
+   "website": "",
+   "description": "Status: Pending | Data size: 7.7 MB",
+   "permalink": "https://www.ransomware.live/id/VVNQUyDigJQgU2FtcGxlIFBhY2sgKDEwIGRhdGFzZXRzKUBUaGVDYWJhbA",
+   "press": "",
+   "infostealer": false,
+   "id": "VVNQUyDigJQgU2FtcGxlIFBhY2sgKDEwIGRhdGFzZXRzKUBUaGVDYWJhbA"
+  },
+  {
+   "victim": "Banlaw.com",
+   "group": "EndZone",
+   "discovered": "2026-12-19T02:52:18.566684+00:00",
+   "attackdate": "2026-12-19T02:52:17.706831+00:00",
+   "country": "AU",
+   "activity": "Professional Services",
+   "website": "Banlaw.com",
+   "description": "Revenue: $27.8 Million\n\nBanlaw.com is an Australian headquartered industrial technology and manufacturing company specializing in fluid management and liquid asset intelligence. They design hardware, software, and site infrastructure to help heavy industries safely transfer, store, monitor, and track high-value fluids—primarily diesel fuel, lubricants, and chemicals—from bulk delivery to vehicle consumption.",
+   "permalink": "https://www.ransomware.live/id/QmFubGF3LmNvbUBFbmRab25l",
+   "press": "",
+   "infostealer": false,
+   "id": "QmFubGF3LmNvbUBFbmRab25l"
+  },
+  {
+   "victim": "UCA General Insurance Services, Inc.",
+   "group": "EndZone",
+   "discovered": "2026-12-19T02:51:58.334828+00:00",
+   "attackdate": "2026-12-19T02:51:57.366085+00:00",
+   "country": "PH",
+   "activity": "Financial Services",
+   "website": "",
+   "description": "Revenue: $30M\n\nUCA General Insurance Services, Inc. is a privately held regional insurance program manager and managing general agency (MGA), specializing in commercial property and casualty insurance. We have exfiltrated over 250GB of very sensitive information and have encrypted files on the network.",
+   "permalink": "https://www.ransomware.live/id/VUNBIEdlbmVyYWwgSW5zdXJhbmNlIFNlcnZpY2VzLCBJbmMuQEVuZFpvbmU",
+   "press": "",
+   "infostealer": false,
+   "id": "VUNBIEdlbmVyYWwgSW5zdXJhbmNlIFNlcnZpY2VzLCBJbmMuQEVuZFpvbmU"
+  },
   {
    "victim": "Redacted",
    "group": "Handsome Boy Hacking Club",
@@ -1360,48 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "RlRJIMK3IFVITlcgRklEVUNJQVJZQFNhbmd1aXM"
-  },
-  {
-   "victim": "rt-pitanie.ru",
-   "group": "Gorgona",
-   "discovered": "2026-12-17T06:22:56.070688+00:00",
-   "attackdate": "2026-12-17T06:22:54.966537+00:00",
-   "country": "RU",
-   "activity": "Agriculture and Food Production",
-   "website": "rt-pitanie.ru",
-   "description": "Revenue: 19.2m$ · Employees: 600-700",
-   "permalink": "https://www.ransomware.live/id/cnQtcGl0YW5pZS5ydUBHb3Jnb25h",
-   "press": "",
-   "infostealer": false,
-   "id": "cnQtcGl0YW5pZS5ydUBHb3Jnb25h"
-  },
-  {
-   "victim": "Measurement Inc",
-   "group": "EndZone",
-   "discovered": "2026-12-17T06:21:54.667857+00:00",
-   "attackdate": "2026-12-17T06:21:53.723157+00:00",
-   "country": "",
-   "activity": "Professional Services",
-   "website": "",
-   "description": "Revenue: $126.7 Million\n\nMeasurment Inc is in the education sector and is a mid-size to large company and a leading provider in their core services. We have over 500GB of data and have encrypted systems on the network.",
-   "permalink": "https://www.ransomware.live/id/TWVhc3VyZW1lbnQgSW5jQEVuZFpvbmU",
-   "press": "",
-   "infostealer": false,
-   "id": "TWVhc3VyZW1lbnQgSW5jQEVuZFpvbmU"
-  },
-  {
-   "victim": "***law.com",
-   "group": "EndZone",
-   "discovered": "2026-12-17T06:21:34.958104+00:00",
-   "attackdate": "2026-12-17T06:21:34.310317+00:00",
-   "country": "",
-   "activity": "Professional Services",
-   "website": "law.com",
-   "description": "Revenue: $27.8 Million\n\n***law.com is an Australian headquartered industrial technology and manufacturing company specializing in fluid management and liquid asset intelligence. They design hardware, software, and site infrastructure to help heavy industries safely transfer, store, monitor, and track high-value fluids—primarily diesel fuel, lubricants, and chemicals—from bulk delivery to vehicle consumption.",
-   "permalink": "https://www.ransomware.live/id/KioqbGF3LmNvbUBFbmRab25l",
-   "press": "",
-   "infostealer": true,
-   "id": "KioqbGF3LmNvbUBFbmRab25l"
   }
  ]
 }
