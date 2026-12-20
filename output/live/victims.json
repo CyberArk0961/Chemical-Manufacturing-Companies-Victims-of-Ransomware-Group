@@ -1,8 +1,22 @@
 {
- "last_updated": "2026-12-20T19:21:19.173Z",
+ "last_updated": "2026-12-20T22:52:58.541Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "Somerset Academy of Las Vegas, Las Vegas, Nevada",
+   "group": "rhysida",
+   "discovered": "2026-12-20T21:55:06.947750+00:00",
+   "attackdate": "2026-12-20T21:54:24.632270+00:00",
+   "country": "US",
+   "activity": "Education",
+   "website": "",
+   "description": "Somerset Academy of Las Vegas, Las Vegas, Nevada 1,171,439 files. 1,906 GBSomerset Academy of Las Vegas is a public charter school network at 4650 Losee Road, North Las Vegas, Nevada, with seven campuses: Aliante, Lone Mountain, Losee, North Las Vegas, Skye Canyon, Skye Pointe and Stephanie. The network teaches kindergarten through grade 12 to 9,528 students with more than 400 teachers. Its back office is run by Academica Nevada. In fiscal year 2025 its revenue was 111.0 million USD and its expenses 114.0 million USD. Its domain is ssac.local.In November 2026 a complete copy of the network's s",
+   "permalink": "https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE",
+   "press": "",
+   "infostealer": false,
+   "id": "U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE"
+  },
   {
    "victim": "QSR24h",
    "group": "Wallstreet",
@@ -1388,20 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "R29vZHMgQW5kIFNlcnZpY2VzIE5ldHdvcmsgR3N0bkBtZWR1c2Fsb2NrZXI"
-  },
-  {
-   "victim": "lonsmith.com",
-   "group": "lockbit5",
-   "discovered": "2026-12-17T17:43:19.286480+00:00",
-   "attackdate": "2026-12-17T16:24:00+00:00",
-   "country": "GB",
-   "activity": "Not Found",
-   "website": "lonsmith.com",
-   "description": "Lon Smith Roofing is a highly-rated roofing company based in Dallas and Fort Worth, Texas, with over...",
-   "permalink": "https://www.ransomware.live/id/bG9uc21pdGguY29tQGxvY2tiaXQ1",
-   "press": "",
-   "infostealer": true,
-   "id": "bG9uc21pdGguY29tQGxvY2tiaXQ1"
   }
  ]
 }
