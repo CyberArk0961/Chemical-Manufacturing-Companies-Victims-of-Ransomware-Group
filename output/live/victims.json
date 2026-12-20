@@ -1,8 +1,50 @@
 {
- "last_updated": "2026-12-20T02:25:41.163Z",
+ "last_updated": "2026-12-20T08:46:12.373Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "scigage",
+   "group": "incransom",
+   "discovered": "2026-12-20T07:15:12.100906+00:00",
+   "attackdate": "2026-12-19T06:13:00+00:00",
+   "country": "US",
+   "activity": "Technology",
+   "website": "",
+   "description": "100GB (including: drawings/diagrams from individual clients, contracts and etc)\r\n\r\nhttps://www.scigage.com/ \r\nStandard Components, LLC, a privately owned business, specializes in the design, build, and certification of Aerospace, Defense and Automotive Checking Fixtures, Holding Fixtures, Transport Fixtures and Assembly Tooling",
+   "permalink": "https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20",
+   "press": "",
+   "infostealer": false,
+   "id": "c2NpZ2FnZUBpbmNyYW5zb20"
+  },
+  {
+   "victim": "Bolttech",
+   "group": "Syntax",
+   "discovered": "2026-12-20T06:30:15.030139+00:00",
+   "attackdate": "2026-12-20T06:29:58.328205+00:00",
+   "country": "SG",
+   "activity": "Financial Services",
+   "website": "",
+   "description": "A global insurtech company that helps businesses offer embedded insurance and protection products. (450k+ records)",
+   "permalink": "https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4",
+   "press": "",
+   "infostealer": false,
+   "id": "Qm9sdHRlY2hAU3ludGF4"
+  },
+  {
+   "victim": "MC Real Estate Investments",
+   "group": "Panzer",
+   "discovered": "2026-12-20T05:55:23.478417+00:00",
+   "attackdate": "2026-12-20T05:38:19+00:00",
+   "country": "",
+   "activity": "Other",
+   "website": "",
+   "description": "MC Inversiones Inmobiliarias was founded in Lima in 2008 by Carlos Manuel Martínez Milón. Since then, the company has specialized in developing residential projects in the city's most established districts, with a strong presence in San Isidro and a diverse portfolio ranging from boutique buildings to mid-scale projects in Miraflores and other high-demand districts.",
+   "permalink": "https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy",
+   "press": "",
+   "infostealer": false,
+   "id": "TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy"
+  },
   {
    "victim": "GoJitsu",
    "group": "emperador",
@@ -1360,48 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "TWFyc2hhbGwgTXVuaWNpcGFsIFV0aWxpdGllc0BxaWxpbg"
-  },
-  {
-   "victim": "Steptoe & Johnson PLLC",
-   "group": "metaencryptor",
-   "discovered": "2026-12-17T12:51:50.634324+00:00",
-   "attackdate": "2026-12-15T00:00:00+00:00",
-   "country": "US",
-   "activity": "Professional Services",
-   "website": "",
-   "description": "Steptoe & Johnson PLLC is a national law firm with core strengths in energy, labor & employment, litigation, and transactional law.\n\nRevenue: $131.2M",
-   "permalink": "https://www.ransomware.live/id/U3RlcHRvZSAmIEpvaG5zb24gUExMQ0BtZXRhZW5jcnlwdG9y",
-   "press": "",
-   "infostealer": false,
-   "id": "U3RlcHRvZSAmIEpvaG5zb24gUExMQ0BtZXRhZW5jcnlwdG9y"
-  },
-  {
-   "victim": "parishmgt.com",
-   "group": "m3rx",
-   "discovered": "2026-12-17T12:09:06.242309+00:00",
-   "attackdate": "2026-12-17T12:08:22.283729+00:00",
-   "country": "US",
-   "activity": "Professional Services",
-   "website": "parishmgt.com",
-   "description": "+1(914) 355-4690  , Parish Property Management (PPM) specializes in restoration and facilities management, offering services such as real estate transactions, master planning, construction management, and building operations and maintenance. The company primarily serves religious institutions, including churches, chapels, schools, and senior care residences. PPM is dedicated to managing religious buildings and has a long-standing history of expertise in this niche. Their services also include church-specific needs like stained glass installation, altars, and sound systems Stolen: 840Gb 215,468",
-   "permalink": "https://www.ransomware.live/id/cGFyaXNobWd0LmNvbUBtM3J4",
-   "press": "",
-   "infostealer": true,
-   "id": "cGFyaXNobWd0LmNvbUBtM3J4"
-  },
-  {
-   "victim": "Stanley Black & Decker",
-   "group": "Redwire",
-   "discovered": "2026-12-17T11:56:47.289066+00:00",
-   "attackdate": "2026-12-17T11:56:31.083066+00:00",
-   "country": "US",
-   "activity": "Manufacturing",
-   "website": "stanleyblackanddecker.com",
-   "description": "Status: Published | Leak date: 2026-12-18\nStanley Black & Decker is the world's largest tool and outdoor equipment manufacturer (stanleyblackanddecker.com, $15.1B revenue)\nToday, we are leaking the following data:\n7,200,426 support ticket records from their global Zendesk platform covering all brands including DEWALT, CRAFTSMAN, and BLACK+DECKER, with customer intake forms containing names, emails, phone numbers, home addresses, product, order, and warranty details\n9,220,437 customer records with names, emails, phone numbers, home addresses, and more.",
-   "permalink": "https://www.ransomware.live/id/U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl",
-   "press": "",
-   "infostealer": true,
-   "id": "U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl"
   }
  ]
 }
