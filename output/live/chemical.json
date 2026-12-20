@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-20T14:54:21.394Z",
+ "last_updated": "2026-12-20T19:21:19.192Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1826,
+ "count": 1827,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 160,
  "victims": [
+  {
+   "victim": "Auto Contrôle Savoyard",
+   "group": "Alduin",
+   "discovered": "2026-12-20T17:50:19.777081+00:00",
+   "attackdate": "2026-12-20T00:00:00+00:00",
+   "country": "FR",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Auto Contrôle Savoyard, a specialized vehicle inspection facility located in Aix-les-Bains, in Savoie, reportedly had a leaked 371,040 KB and 26,881 KB JSONL file containing customers/vehicles data, including customer names and surnames, email addresses, phone numbers, vehicle registration numbers (license plates), vehicle information (make, model, VIN and energy type), commercial information (service prices, total amounts and service types), administrative information (customer IDs, appointment IDs, vehicle IDs, service IDs and user IDs), appointment records (dates, times and duration), and v",
+   "permalink": "https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu",
+   "press": "",
+   "infostealer": false,
+   "id": "QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu",
+   "chemical": false
+  },
   {
    "victim": "catalyst.com",
    "group": "lockbit5",
