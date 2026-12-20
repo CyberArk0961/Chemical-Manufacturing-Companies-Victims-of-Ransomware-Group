@@ -1,8 +1,64 @@
 {
- "last_updated": "2026-12-19T23:35:38.178Z",
+ "last_updated": "2026-12-20T02:25:41.163Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "GoJitsu",
+   "group": "emperador",
+   "discovered": "2026-12-20T02:22:51.310654+00:00",
+   "attackdate": "2026-12-19T16:10:00+00:00",
+   "country": "",
+   "activity": "Technology",
+   "website": "",
+   "description": "Jitsu (formerly AxleHire) US last-mile delivery carrier rebranded in 2024, running parcels for HelloFresh, EveryPlate, Factor 75 and similar brands out of its own routing and tracking stack.\n\nWe hold the live tracking database: 3,377,644 shipment records. 1,168,479 with exact street, apartment number and full mobile number, the rest with city, ZIP and coordinates; plus order IDs, masked emails, two years of delivery dates and doorstep photos.\n\nAsking $475,000(BTC/XMR) to make it disappear.\n\nEmail: meowxrahh@riseup.net\n\nFollow the instructions sent via email.\n\nSession: 05eee40acad3303b1cd00a217",
+   "permalink": "https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I",
+   "press": "",
+   "infostealer": false,
+   "id": "R29KaXRzdUBlbXBlcmFkb3I"
+  },
+  {
+   "victim": "ISCKSA",
+   "group": "Sanguis",
+   "discovered": "2026-12-19T23:31:46.184846+00:00",
+   "attackdate": "2026-12-19T08:00:00+00:00",
+   "country": "",
+   "activity": "Not Found",
+   "website": "",
+   "description": "CASE-14. The maintenance portal for a Saudi contracting group handed back full user rows from its own forgot-password endpoint â MD5 hashes and reset keys included. Resetting without mailbox access produced a portal token, and the token opened every maintenance contract by IDOR. Sector: Contracting / Maintenance. Records: 2,034. Ransom ask: $150,000 (XMR). Status: open. Claimed data: portal users: 197 accounts, MD5 password and reset key exposed per row; persons: 881 records, 178 of them ISCC staff; customers: 2,034 accounts with 4,222 contacts, 4,492 emails, 10,683 phones; contracts: 80 mai",
+   "permalink": "https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM",
+   "press": "",
+   "infostealer": false,
+   "id": "SVNDS1NBQFNhbmd1aXM"
+  },
+  {
+   "victim": "NAZIH GROUP",
+   "group": "Sanguis",
+   "discovered": "2026-12-19T23:31:10.180251+00:00",
+   "attackdate": "2026-12-18T08:00:00+00:00",
+   "country": "",
+   "activity": "Other",
+   "website": "",
+   "description": "CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and fleet, with the domain Administrator bind and the SMTP credentials alongside it. The estate is down and has stayed down. Sector: Trading / Service. Records: 32,274. Ransom ask: $450,000 (XMR). Status: open. Claimed data: users: 161 accounts, 156 carrying pbkdf2_sha512 hashes; HR records: 574 employees â Emirates ID 258, passport 543, visa 522, work permit 553, MOL 417; partners: 32,274 customer re",
+   "permalink": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw",
+   "press": "",
+   "infostealer": false,
+   "id": "TkFaSUggR1JPVVBAU2FuZ3Vpcw"
+  },
+  {
+   "victim": "CIRSA",
+   "group": "Sanguis",
+   "discovered": "2026-12-19T23:30:23.789973+00:00",
+   "attackdate": "2026-12-17T08:00:00+00:00",
+   "country": "ES",
+   "activity": "Hospitality",
+   "website": "",
+   "description": "CASE-12. The workforce platform behind a multinational gaming group answered to an unsigned SAML assertion. One POST to the production SSO callback returned a SuperAdmin session, and with it the time, absence and organisational record of every employee on the platform. Sector: Gaming / HR ops. Records: 4,790. Status: open. Claimed data: employee master: 4,790 team_admin records, 323 approvers; contacts: 1,841 rows â external ID, full name, email, flags; absence requests: 25,842 â approved 20,967, rejected 4,708, pending 166; org structure: 608 companies, 2,521 work centres, 3,643 org units",
+   "permalink": "https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw",
+   "press": "",
+   "infostealer": false,
+   "id": "Q0lSU0FAU2FuZ3Vpcw"
+  },
   {
    "victim": "Office Public de l'Habitat d'Aubervilliers",
    "group": "qilin",
@@ -1346,62 +1402,6 @@
    "press": "",
    "infostealer": true,
    "id": "U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl"
-  },
-  {
-   "victim": "Americana (KFC)",
-   "group": "TakeOver",
-   "discovered": "2026-12-17T11:21:05.779094+00:00",
-   "attackdate": "2026-12-16T20:38:00+00:00",
-   "country": "AE",
-   "activity": "Retail & E-Commerce",
-   "website": "",
-   "description": "Customer order records from the region's KFC operation. Records: 4M+ customer orders. Region: MENA. Sector: Food service. Demand: 6 BTC / 745 XMR. Status: Awaiting Payment.",
-   "permalink": "https://www.ransomware.live/id/QW1lcmljYW5hIChLRkMpQFRha2VPdmVy",
-   "press": "",
-   "infostealer": false,
-   "id": "QW1lcmljYW5hIChLRkMpQFRha2VPdmVy"
-  },
-  {
-   "victim": "E Ink Holdings Inc.",
-   "group": "pear",
-   "discovered": "2026-12-17T11:16:44.988796+00:00",
-   "attackdate": "2026-12-01T00:00:00+00:00",
-   "country": "US",
-   "activity": "Technology",
-   "website": "eink.com",
-   "description": "Global technology company specializing in electronic paper (ePaper) and electrophoretic display technology",
-   "permalink": "https://www.ransomware.live/id/RSBJbmsgSG9sZGluZ3MgSW5jLkBwZWFy",
-   "press": "",
-   "infostealer": true,
-   "id": "RSBJbmsgSG9sZGluZ3MgSW5jLkBwZWFy"
-  },
-  {
-   "victim": "Weinberg Wheeler Hudgins Gunn & Dial",
-   "group": "SilentRansomGroup",
-   "discovered": "2026-12-17T09:40:21.142905+00:00",
-   "attackdate": "2026-12-17T09:40:20.017809+00:00",
-   "country": "US",
-   "activity": "Professional Services",
-   "website": "",
-   "description": "Weinberg, Wheeler, Hudgins, Gunn & Dial, LLC is a national litigation firm specializing in constructio…",
-   "permalink": "https://www.ransomware.live/id/V2VpbmJlcmcgV2hlZWxlciBIdWRnaW5zIEd1bm4gJiBEaWFsQFNpbGVudFJhbnNvbUdyb3Vw",
-   "press": "",
-   "infostealer": false,
-   "id": "V2VpbmJlcmcgV2hlZWxlciBIdWRnaW5zIEd1bm4gJiBEaWFsQFNpbGVudFJhbnNvbUdyb3Vw"
-  },
-  {
-   "victim": "Accenture",
-   "group": "N0n",
-   "discovered": "2026-12-17T09:36:01.028044+00:00",
-   "attackdate": "2026-12-10T09:57:28.252741+00:00",
-   "country": "IE",
-   "activity": "Professional Services",
-   "website": "",
-   "description": "professional services and location analytics · Ireland | us visit files 2021 2022: 800 files; 211876 rows verified in one; 24.7M to 79.5M rows per day documented records; device linkage files 2021 2022: 303 files; 3350110 rows verified in one records; daily report manifests: 134 files records | [NOT PAID — EXPOSED]\n\nInitially listed anonymously by N0n as \"Company #380\" on 2026-12-10.",
-   "permalink": "https://www.ransomware.live/id/QWNjZW50dXJlQE4wbg",
-   "press": "",
-   "infostealer": false,
-   "id": "QWNjZW50dXJlQE4wbg"
   }
  ]
 }
