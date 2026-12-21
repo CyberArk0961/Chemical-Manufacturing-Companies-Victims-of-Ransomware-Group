@@ -1,13 +1,58 @@
 {
- "last_updated": "2026-12-21T08:59:34.495Z",
+ "last_updated": "2026-12-21T19:02:43.331Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1827,
+ "count": 1828,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 160,
+ "chemical_matches": 159,
  "victims": [
+  {
+   "victim": "ioncor-batteries.com",
+   "group": "2027 Dataleaks",
+   "discovered": "2026-12-21T17:54:17.345109+00:00",
+   "attackdate": "2026-12-21T17:54:04.522650+00:00",
+   "country": "DE",
+   "activity": "Manufacturing",
+   "website": "ioncor-batteries.com",
+   "description": "18,716 files from IONCOR expose employee identity documents, multi-year headcount planning and the internal structure behind battery operations. Staff records combine names, roles, managers, sites and vacancies, while personal-information material includes national identity, citizenship, contact and banking fields.\n\nThe archive also contains populated VPN configuration and provider credential fields, alongside supplier and accounting mappings. Security design documents, audit notes and completed internal findings reveal how systems, access and control responsibilities were discussed across cur",
+   "permalink": "https://www.ransomware.live/id/aW9uY29yLWJhdHRlcmllcy5jb21AMjAyNyBEYXRhbGVha3M",
+   "press": "",
+   "infostealer": false,
+   "id": "aW9uY29yLWJhdHRlcmllcy5jb21AMjAyNyBEYXRhbGVha3M",
+   "chemical": false
+  },
+  {
+   "victim": "aerzen.com",
+   "group": "2027 Dataleaks",
+   "discovered": "2026-12-21T15:52:06.042115+00:00",
+   "attackdate": "2026-12-21T15:51:52.373137+00:00",
+   "country": "DE",
+   "activity": "Manufacturing",
+   "website": "aerzen.com",
+   "description": "AERZEN’s internal files expose the engineering and commercial machinery behind its international operations. Project records include wastewater-treatment designs, equipment proposals, control-system requirements and maintenance scopes. Supplier pricing, customer contacts, contractual terms and corporate bank settlement instructions sit alongside them.\n\nThe material reaches current projects and internal plans, including a future commercial and operational reorganization. Employee identity documents, payroll procedures and benefits records add a separate personal-data dimension.\n\nCustomers’ infr",
+   "permalink": "https://www.ransomware.live/id/YWVyemVuLmNvbUAyMDI3IERhdGFsZWFrcw",
+   "press": "",
+   "infostealer": true,
+   "id": "YWVyemVuLmNvbUAyMDI3IERhdGFsZWFrcw",
+   "chemical": false
+  },
+  {
+   "victim": "Momentum Textiles & Wallcovering",
+   "group": "ransomhouse",
+   "discovered": "2026-12-21T12:44:35.396173+00:00",
+   "attackdate": "2026-12-21T00:00:00+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "momentumco.com",
+   "description": "Momentum Textiles & Wallcovering is the leading supplier of textiles and wallcoverings for the commercial interiors market, headquartered in Irvine, California. The company provides comprehensive design solutions across the hospitality, workplace, healthcare, and education sectors, with a strong focus on sustainability and innovation. Its portfolio spans four specialist brands—Momentum, D.L. Couch, Eykon, and TRI-KES—and includes products certified to GREENGUARD and Cradle to Cradle standards. Momentum is actively expanding through strategic acquisitions, including B+N Industries (2025) and Ch",
+   "permalink": "https://www.ransomware.live/id/TW9tZW50dW0gVGV4dGlsZXMgJiBXYWxsY292ZXJpbmdAcmFuc29taG91c2U",
+   "press": "",
+   "infostealer": false,
+   "id": "TW9tZW50dW0gVGV4dGlsZXMgJiBXYWxsY292ZXJpbmdAcmFuc29taG91c2U",
+   "chemical": false
+  },
   {
    "victim": "Auto Contrôle Savoyard",
    "group": "Alduin",
@@ -82,36 +127,6 @@
    "infostealer": false,
    "id": "SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ",
    "chemical": false
-  },
-  {
-   "victim": "SolidCAM",
-   "group": "metaencryptor",
-   "discovered": "2026-12-19T12:11:27.620570+00:00",
-   "attackdate": "2026-12-15T00:00:00+00:00",
-   "country": "US",
-   "activity": "Manufacturing",
-   "website": "solidcam.com",
-   "description": "SolidCAM delivers CAM software for CNC machining in one integrated system built to support faster programming and more consistent output.\n\nRevenue: $52.5M",
-   "permalink": "https://www.ransomware.live/id/U29saWRDQU1AbWV0YWVuY3J5cHRvcg",
-   "press": "",
-   "infostealer": true,
-   "id": "U29saWRDQU1AbWV0YWVuY3J5cHRvcg",
-   "chemical": false
-  },
-  {
-   "victim": "Banlaw.com",
-   "group": "EndZone",
-   "discovered": "2026-12-19T02:52:18.566684+00:00",
-   "attackdate": "2026-12-19T02:52:17.706831+00:00",
-   "country": "AU",
-   "activity": "Professional Services",
-   "website": "Banlaw.com",
-   "description": "Revenue: $27.8 Million\n\nBanlaw.com is an Australian headquartered industrial technology and manufacturing company specializing in fluid management and liquid asset intelligence. They design hardware, software, and site infrastructure to help heavy industries safely transfer, store, monitor, and track high-value fluids—primarily diesel fuel, lubricants, and chemicals—from bulk delivery to vehicle consumption.",
-   "permalink": "https://www.ransomware.live/id/QmFubGF3LmNvbUBFbmRab25l",
-   "press": "",
-   "infostealer": false,
-   "id": "QmFubGF3LmNvbUBFbmRab25l",
-   "chemical": true
   },
   {
    "victim": "Levitt-Safety",
