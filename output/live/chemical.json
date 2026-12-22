@@ -1,12 +1,12 @@
 {
- "last_updated": "2026-12-22T01:29:19.722Z",
+ "last_updated": "2026-12-22T07:59:15.332Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1831,
+ "count": 1830,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 160,
+ "chemical_matches": 159,
  "victims": [
   {
    "victim": "INTERLAB S.A.",
@@ -112,21 +112,6 @@
    "infostealer": true,
    "id": "QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu",
    "chemical": false
-  },
-  {
-   "victim": "catalyst.com",
-   "group": "lockbit5",
-   "discovered": "2026-12-20T11:46:59.375735+00:00",
-   "attackdate": "2026-12-20T11:40:00+00:00",
-   "country": "",
-   "activity": "Technology",
-   "website": "catalyst.com",
-   "description": "We partner with B2B companies at the inflection point from startup to expansion.",
-   "permalink": "https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1",
-   "press": "",
-   "infostealer": true,
-   "id": "Y2F0YWx5c3QuY29tQGxvY2tiaXQ1",
-   "chemical": true
   },
   {
    "victim": "Brady",
