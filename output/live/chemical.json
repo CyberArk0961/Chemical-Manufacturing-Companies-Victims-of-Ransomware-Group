@@ -1,13 +1,43 @@
 {
- "last_updated": "2026-12-22T07:59:15.332Z",
+ "last_updated": "2026-12-22T15:55:04.527Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1830,
+ "count": 1832,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 159,
  "victims": [
+  {
+   "victim": "Anderson Industrial Engines Co., Inc.",
+   "group": "RunSomeWares",
+   "discovered": "2026-12-22T08:58:32.837816+00:00",
+   "attackdate": "2026-12-22T08:58:10.955873+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Anderson Industrial Engines Co., Inc. distributes and packages industrial engine and electrical generator sets.",
+   "permalink": "https://www.ransomware.live/id/QW5kZXJzb24gSW5kdXN0cmlhbCBFbmdpbmVzIENvLiwgSW5jLkBSdW5Tb21lV2FyZXM",
+   "press": "",
+   "infostealer": false,
+   "id": "QW5kZXJzb24gSW5kdXN0cmlhbCBFbmdpbmVzIENvLiwgSW5jLkBSdW5Tb21lV2FyZXM",
+   "chemical": false
+  },
+  {
+   "victim": "DOMAR Construction & Development Ltd, Yehud, Israel",
+   "group": "rhysida",
+   "discovered": "2026-12-22T08:44:25.099853+00:00",
+   "attackdate": "2026-12-22T08:43:39.562880+00:00",
+   "country": "IL",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "DOMAR Construction & Development Ltd, Yehud, Israel DOMAR Construction & Development Ltd is a construction and investment company at 11 AltalefAvraham Street, industrial zone of Yehud, Israel. Registration 51-063728-3, DUNS 60-028-8955.Founded in February 1973. Twenty employees. David Merari holds 96 per cent of the company,Miki Miryam Merari the remaining 4.The company heads a group of nineteen firms: building and development, contract works, towercranes, metal works, car leasing and repair shops, a travel agency and coach operator, a gasstation, a law practice, a chain of cafes, and a maker ",
+   "permalink": "https://www.ransomware.live/id/RE9NQVIgQ29uc3RydWN0aW9uICYgRGV2ZWxvcG1lbnQgTHRkLCBZZWh1ZCwgSXNyYWVsQHJoeXNpZGE",
+   "press": "",
+   "infostealer": false,
+   "id": "RE9NQVIgQ29uc3RydWN0aW9uICYgRGV2ZWxvcG1lbnQgTHRkLCBZZWh1ZCwgSXNyYWVsQHJoeXNpZGE",
+   "chemical": false
+  },
   {
    "victim": "INTERLAB S.A.",
    "group": "spacebears",
