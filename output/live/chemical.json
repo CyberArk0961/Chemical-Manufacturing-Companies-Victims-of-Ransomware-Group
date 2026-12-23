@@ -1,13 +1,43 @@
 {
- "last_updated": "2026-12-22T21:30:09.902Z",
+ "last_updated": "2026-12-23T01:47:47.176Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1837,
+ "count": 1839,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 159,
  "victims": [
+  {
+   "victim": "Thomson Linear",
+   "group": "Redwire",
+   "discovered": "2026-12-22T21:34:16.747714+00:00",
+   "attackdate": "2026-12-22T21:33:53.466631+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "thomsonlinear.com",
+   "description": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nThomson Linear is a leading US manufacturer of linear motion systems, part of Regal Rexnord (thomsonlinear.com)\nWe hold over 179,000 records from the engineering portal: over 27,000 customer account profiles with names, work email addresses, cities, and countries from the single-sign-on directory, plus over 152,000 CAD file download records covering which customers downloaded which product drawings and when.\nA sample is available at:\nhttp://pgapyhd5dvytvaxjvfpjmzoroeha6j3h4jn6c67ssmwvqnl2lroubfad.onion/LStZ7whbuwYVNsmf/ThomsonLinear_Sample.7z\nT",
+   "permalink": "https://www.ransomware.live/id/VGhvbXNvbiBMaW5lYXJAUmVkd2lyZQ",
+   "press": "",
+   "infostealer": true,
+   "id": "VGhvbXNvbiBMaW5lYXJAUmVkd2lyZQ",
+   "chemical": false
+  },
+  {
+   "victim": "Usha Fire",
+   "group": "netrunner",
+   "discovered": "2026-12-22T21:27:03.513389+00:00",
+   "attackdate": "2026-12-22T21:26:50.050273+00:00",
+   "country": "IN",
+   "activity": "Manufacturing",
+   "website": "ushafire.com",
+   "description": "Usha Fire Safety Equipment provides fire and safety products, including portable extinguishers, fixed fire-protection systems, accessories and safety solutions.",
+   "permalink": "https://www.ransomware.live/id/VXNoYSBGaXJlQG5ldHJ1bm5lcg",
+   "press": "",
+   "infostealer": true,
+   "id": "VXNoYSBGaXJlQG5ldHJ1bm5lcg",
+   "chemical": false
+  },
   {
    "victim": "Opus Packaging",
    "group": "Global Secret Group",
