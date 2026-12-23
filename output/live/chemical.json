@@ -1,13 +1,58 @@
 {
- "last_updated": "2026-12-23T01:47:47.176Z",
+ "last_updated": "2026-12-23T16:40:08.610Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1839,
+ "count": 1842,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 159,
+ "chemical_matches": 160,
  "victims": [
+  {
+   "victim": "Barry Roofing, Inc.",
+   "group": "qilin",
+   "discovered": "2026-12-23T14:39:50.256262+00:00",
+   "attackdate": "2026-12-23T00:00:00+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "www.barryroofing.com",
+   "description": "N/A",
+   "permalink": "https://www.ransomware.live/id/QmFycnkgUm9vZmluZywgSW5jLkBxaWxpbg",
+   "press": "",
+   "infostealer": false,
+   "id": "QmFycnkgUm9vZmluZywgSW5jLkBxaWxpbg",
+   "chemical": false
+  },
+  {
+   "victim": "B.one Furniture Co., Ltd",
+   "group": "ransomhouse",
+   "discovered": "2026-12-23T13:35:48.868453+00:00",
+   "attackdate": "2026-12-04T00:00:00+00:00",
+   "country": "TH",
+   "activity": "Manufacturing",
+   "website": "b-one-furniture.com",
+   "description": "B.one Furniture Co., Ltd. (Dongguan Boyi Furniture Co., Ltd.) is a professional furniture company specializing in product planning, R&D, manufacturing, and customer service. It delivers professional seating and workspace solutions to customers worldwide, serving more than 60 countries and regions. The company was founded in 2003 (corporate registration is dated to 2013 in some records) and has partnered with international designers including Baldanzi & Novelli, Claudio Francesco Bellini, and Zooey Chu. B.one also holds more than 80 industrial design and utility model patents in China and other",
+   "permalink": "https://www.ransomware.live/id/Qi5vbmUgRnVybml0dXJlIENvLiwgTHRkQHJhbnNvbWhvdXNl",
+   "press": "",
+   "infostealer": false,
+   "id": "Qi5vbmUgRnVybml0dXJlIENvLiwgTHRkQHJhbnNvbWhvdXNl",
+   "chemical": false
+  },
+  {
+   "victim": "DVA International GmbH",
+   "group": "aurora",
+   "discovered": "2026-12-23T10:52:53.128103+00:00",
+   "attackdate": "2026-12-23T00:00:00+00:00",
+   "country": "DE",
+   "activity": "Other",
+   "website": "DVA International GmbH",
+   "description": "[manufacturer] DVA Group — legally DVA International GmbH, commercial register HRB 100926 of the Hamburg District Court, VAT ID DE814886292 — is a family-owned global chemical company founded in 1968 by Detlef von Appen and headquartered at Valentinskamp 70 / EMPORIO, 20355 Hamburg, Germany, under Managing Directors Matthias Damm and Peter Zimmermann. The group operates four divisions — DVA Agro (crop protection, crop nutrition incl. the proprietary Incentia™ technology, bio-products, adjuvants), DVA Plastics (engineering thermoplastics distribution), DVA Health & Nutrition (food additives, ph",
+   "permalink": "https://www.ransomware.live/id/RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE",
+   "press": "",
+   "infostealer": false,
+   "id": "RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE",
+   "chemical": true
+  },
   {
    "victim": "Thomson Linear",
    "group": "Redwire",
