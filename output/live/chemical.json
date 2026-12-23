@@ -1,13 +1,58 @@
 {
- "last_updated": "2026-12-23T16:40:08.610Z",
+ "last_updated": "2026-12-23T21:37:17.987Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1842,
+ "count": 1844,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 160,
  "victims": [
+  {
+   "victim": "Guangdong Nanfeng Group",
+   "group": "Vexy Ransomware",
+   "discovered": "2026-12-23T19:22:23.202032+00:00",
+   "attackdate": "2026-12-21T20:18:04+00:00",
+   "country": "CN",
+   "activity": "Manufacturing",
+   "website": "nanfeng.cn",
+   "description": "Nanfeng Group is a privately owned diversified conglomerate based in Dongguan, China, founded in 1995. The company primarily focuses on real estate development, construction, and property management, with additional business activities in environmental protection, passenger transportation, shipping, and building materials. The group operates through more than 20 subsidiaries across various industries.",
+   "permalink": "https://www.ransomware.live/id/R3Vhbmdkb25nIE5hbmZlbmcgR3JvdXBAVmV4eSBSYW5zb213YXJl",
+   "press": "",
+   "infostealer": false,
+   "id": "R3Vhbmdkb25nIE5hbmZlbmcgR3JvdXBAVmV4eSBSYW5zb213YXJl",
+   "chemical": false
+  },
+  {
+   "victim": "C&C Offset Printing",
+   "group": "N0n",
+   "discovered": "2026-12-23T18:32:21.610501+00:00",
+   "attackdate": "2026-12-16T18:00:48.987037+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "book manufacturing and publishing production services · United States | Production correspondence and design files for named book publishers and publishing programs of a book manufacturing sales office; The office business system tree with staff user profiles and database configurations | [NOT PAID — EXPOSED]\n\nInitially listed anonymously by N0n as \"Company #393\" on 2026-12-16.",
+   "permalink": "https://www.ransomware.live/id/QyZDIE9mZnNldCBQcmludGluZ0BOMG4",
+   "press": "",
+   "infostealer": false,
+   "id": "QyZDIE9mZnNldCBQcmludGluZ0BOMG4",
+   "chemical": false
+  },
+  {
+   "victim": "Allied Moulded Products",
+   "group": "Global Secret Group",
+   "discovered": "2026-12-23T18:24:29.527364+00:00",
+   "attackdate": "2026-12-23T18:23:39.810198+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "www.alliedmoulded.com",
+   "description": "Country: Bryan, Ohio, 43506, US |\nWebsite: www.alliedmoulded.com |\nRevenue: $66 Million |\nIndustry: Manufacturing, Building Materials, Plastic & Packing, Conteyners |\nEmployees: 201-500 |\nProperties: 546 GB (1,326,175 Files, 625,502 Folders)",
+   "permalink": "https://www.ransomware.live/id/QWxsaWVkIE1vdWxkZWQgUHJvZHVjdHNAR2xvYmFsIFNlY3JldCBHcm91cA",
+   "press": "",
+   "infostealer": false,
+   "id": "QWxsaWVkIE1vdWxkZWQgUHJvZHVjdHNAR2xvYmFsIFNlY3JldCBHcm91cA",
+   "chemical": true
+  },
   {
    "victim": "Barry Roofing, Inc.",
    "group": "qilin",
@@ -202,21 +247,6 @@
    "infostealer": true,
    "id": "SU5URVJMQUIgUy5BLkBzcGFjZWJlYXJz",
    "chemical": false
-  },
-  {
-   "victim": "Ravi Autos Sundar (Pvt) Ltd",
-   "group": "spacebears",
-   "discovered": "2026-12-21T21:59:16.216127+00:00",
-   "attackdate": "2026-12-21T21:58:56.261843+00:00",
-   "country": "LK",
-   "activity": "Transportation",
-   "website": "ravisundar.com",
-   "description": "Lahore-based automotive components manufacturer — high-pressure aluminium die casting, plastic injection moulding, machining and metalizing. Tier 1 supplier to Indus Motor Company and Yamaha Motor Pakistan; same entity runs the OKLA electric scooter brand.~500 GB from the company's file server. Finance, costing, tax and audit files; board and strategy material; HR records and employee photos; import/export paperwork; die casting drawings and QC data; IT and sales data. Split by division (2W two-wheelers, 4W four-wheelers) plus a folder for AYMETALS. https://ravisundar.com/",
-   "permalink": "https://www.ransomware.live/id/UmF2aSBBdXRvcyBTdW5kYXIgKFB2dCkgTHRkQHNwYWNlYmVhcnM",
-   "press": "",
-   "infostealer": true,
-   "id": "UmF2aSBBdXRvcyBTdW5kYXIgKFB2dCkgTHRkQHNwYWNlYmVhcnM",
-   "chemical": true
   },
   {
    "victim": "Tennsco LLC",
