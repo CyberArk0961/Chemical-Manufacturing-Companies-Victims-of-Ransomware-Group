@@ -1,8 +1,36 @@
 {
- "last_updated": "2026-12-23T01:47:47.156Z",
+ "last_updated": "2026-12-23T08:50:14.375Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "MDFlow Systems",
+   "group": "Spirals",
+   "discovered": "2026-12-23T04:54:01.471558+00:00",
+   "attackdate": "2026-12-23T04:54:00.460304+00:00",
+   "country": "",
+   "activity": "Technology",
+   "website": "",
+   "description": "MDFlow systems empower healthcare providers, payers and care partners to work and communicate more efficiently and collaboratively.",
+   "permalink": "https://www.ransomware.live/id/TURGbG93IFN5c3RlbXNAU3BpcmFscw",
+   "press": "",
+   "infostealer": false,
+   "id": "TURGbG93IFN5c3RlbXNAU3BpcmFscw"
+  },
+  {
+   "victim": "Bridgeway, Inc. Data Breach",
+   "group": "HYFLOCK",
+   "discovered": "2026-12-23T04:22:54.103761+00:00",
+   "attackdate": "2026-12-23T04:14:43+00:00",
+   "country": "US",
+   "activity": "Financial Services",
+   "website": "bway.org",
+   "description": "Bridgeway, Inc. (Galesburg, IL) is a behavioral health, medical, and social services provider offering mental health, behavioral health, housing (FHA), and residential services in Illinois. Over 500 GB of data was obtained; below are the high-value files (Medical PHI + Core Financial Data) 1. **gbfs-behavioralhealth.zip 868MB** — — Behavioral health department data, including patient PHI, treatment records, and diagnoses. Medical data; highest sensitivity level. 2. **gbfs-humanresources.zip 14.38 GB** —— Latest (12-18) HR data, including employee PII (SSN, payroll, FMLA medical leave, performa",
+   "permalink": "https://www.ransomware.live/id/QnJpZGdld2F5LCBJbmMuIERhdGEgQnJlYWNoQEhZRkxPQ0s",
+   "press": "",
+   "infostealer": false,
+   "id": "QnJpZGdld2F5LCBJbmMuIERhdGEgQnJlYWNoQEhZRkxPQ0s"
+  },
   {
    "victim": "Little Otter Health",
    "group": "Redwire",
@@ -1374,34 +1402,6 @@
    "press": "",
    "infostealer": true,
    "id": "b3Bpc3Jlc2VhcmNoLmNvbUAyMDI3IERhdGFsZWFrcw"
-  },
-  {
-   "victim": "pacificradiology.com",
-   "group": "2027 Dataleaks",
-   "discovered": "2026-12-21T17:50:28.325294+00:00",
-   "attackdate": "2026-12-21T17:50:12.670535+00:00",
-   "country": "US",
-   "activity": "Healthcare",
-   "website": "pacificradiology.com",
-   "description": "9,741 files expose patients’ identities and imaging pathways. Appointment and cancellation records contain names, birth dates, NHI identifiers, phone numbers, examination requirements and scheduling requests, including breast-imaging and injection procedures.\n\nA Healthlink workflow guide carries a shared-service login for patient identity lookup. Payroll amendments, corporate card material, supplier contracts and staff contact records add operational exposure around those patients.\n\nThis is not a procedures-count story. Individual patients’ health identifiers, contact details and imaging needs",
-   "permalink": "https://www.ransomware.live/id/cGFjaWZpY3JhZGlvbG9neS5jb21AMjAyNyBEYXRhbGVha3M",
-   "press": "",
-   "infostealer": true,
-   "id": "cGFjaWZpY3JhZGlvbG9neS5jb21AMjAyNyBEYXRhbGVha3M"
-  },
-  {
-   "victim": "Lon Smith Roofing",
-   "group": "osiris",
-   "discovered": "2026-12-21T17:30:56.881652+00:00",
-   "attackdate": "2026-12-21T00:00:00+00:00",
-   "country": "US",
-   "activity": "Other",
-   "website": "",
-   "description": "Status: Countdown (publication 2026-12-28T15:21:16+00:00) | Country: United States | Revenue: $29,200,000 | Employees: 51-200",
-   "permalink": "https://www.ransomware.live/id/TG9uIFNtaXRoIFJvb2ZpbmdAb3Npcmlz",
-   "press": "",
-   "infostealer": false,
-   "id": "TG9uIFNtaXRoIFJvb2ZpbmdAb3Npcmlz"
   }
  ]
 }
