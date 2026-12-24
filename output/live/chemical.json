@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-24T01:57:56.211Z",
+ "last_updated": "2026-12-24T16:32:51.898Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1846,
+ "count": 1847,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 160,
  "victims": [
+  {
+   "victim": "GKSS Limited",
+   "group": "interlock",
+   "discovered": "2026-12-24T15:10:29.945447+00:00",
+   "attackdate": "2026-12-24T15:10:15.737093+00:00",
+   "country": "GB",
+   "activity": "Manufacturing",
+   "website": "oseyo.co.uk",
+   "description": "Despite its excellent reputation in the community prior to the incident, the management of GKSS Limited chose to disregard cybersecurity measures and acted negligently in protecting the personal data of customers, employees, and suppliers. As a result, the personal data of customers, employees, and suppliers was compromised and stolen. Although the responsible parties offered an opportunity for negotiations, management did not take advantage of it. The failure to allocate sufficient resources to security ultimately jeopardized the safety and privacy of the companys customers and employees.",
+   "permalink": "https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw",
+   "press": "",
+   "infostealer": false,
+   "id": "R0tTUyBMaW1pdGVkQGludGVybG9jaw",
+   "chemical": false
+  },
   {
    "victim": "SUN Automation Group",
    "group": "qilin",
