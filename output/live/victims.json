@@ -1,8 +1,36 @@
 {
- "last_updated": "2026-12-24T01:57:56.194Z",
+ "last_updated": "2026-12-24T08:55:01.031Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "Lancer Insurance",
+   "group": "everest",
+   "discovered": "2026-12-24T03:35:28.302195+00:00",
+   "attackdate": "2026-12-24T02:07:35.895119+00:00",
+   "country": "",
+   "activity": "Financial Services",
+   "website": "",
+   "description": "[AI generated] Lancer Insurance Company is a U.S.-based specialty insurance provider headquartered in Long Beach, New York. It operates within the insurance industry, focusing primarily on commercial transportation coverage, including limousine, livery, bus, and motorcoach operators. The company offers liability, physical damage, and related insurance products tailored to passenger transportation businesses, serving clients mainly across the United States.",
+   "permalink": "https://www.ransomware.live/id/TGFuY2VyIEluc3VyYW5jZUBldmVyZXN0",
+   "press": "",
+   "infostealer": false,
+   "id": "TGFuY2VyIEluc3VyYW5jZUBldmVyZXN0"
+  },
+  {
+   "victim": "Department of Environmental Protection",
+   "group": "everest",
+   "discovered": "2026-12-24T03:34:52.842617+00:00",
+   "attackdate": "2026-12-24T02:07:35.895119+00:00",
+   "country": "",
+   "activity": "Government & Defense",
+   "website": "",
+   "description": "[AI generated] N/A\n\nThe term \"Department of Environmental Protection\" is too generic to identify a specific company, as it refers to a type of government agency name used by multiple jurisdictions, most notably the New Jersey Department of Environmental Protection and the New York City Department of Environmental Protection in the United States, among other state and local agencies worldwide. These are public sector environmental regulatory bodies, not private companies, responsible for enforcing environmental laws, managing natural resources, monitoring pollution, and overseeing water and was",
+   "permalink": "https://www.ransomware.live/id/RGVwYXJ0bWVudCBvZiBFbnZpcm9ubWVudGFsIFByb3RlY3Rpb25AZXZlcmVzdA",
+   "press": "",
+   "infostealer": false,
+   "id": "RGVwYXJ0bWVudCBvZiBFbnZpcm9ubWVudGFsIFByb3RlY3Rpb25AZXZlcmVzdA"
+  },
   {
    "victim": "CNC Catastrophe & National Claims",
    "group": "everest",
@@ -1374,34 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "T3B1cyBQYWNrYWdpbmdAR2xvYmFsIFNlY3JldCBHcm91cA"
-  },
-  {
-   "victim": "rba.es",
-   "group": "BrainCipher",
-   "discovered": "2026-12-22T20:21:18.976573+00:00",
-   "attackdate": "2026-12-22T20:21:00.449283+00:00",
-   "country": "ES",
-   "activity": "Professional Services",
-   "website": "rba.es",
-   "description": "[AI generated] N/A",
-   "permalink": "https://www.ransomware.live/id/cmJhLmVzQEJyYWluQ2lwaGVy",
-   "press": "",
-   "infostealer": true,
-   "id": "cmJhLmVzQEJyYWluQ2lwaGVy"
-  },
-  {
-   "victim": "alfagroup.it",
-   "group": "safepay",
-   "discovered": "2026-12-22T20:09:19.790880+00:00",
-   "attackdate": "2026-12-22T19:03:14.560785+00:00",
-   "country": "IT",
-   "activity": "Other",
-   "website": "alfagroup.it",
-   "description": "Founded in 1996 and headquartered in Rome, Italy, the company initially operated as a system integrator and developer of business …",
-   "permalink": "https://www.ransomware.live/id/YWxmYWdyb3VwLml0QHNhZmVwYXk",
-   "press": "",
-   "infostealer": true,
-   "id": "YWxmYWdyb3VwLml0QHNhZmVwYXk"
   }
  ]
 }
