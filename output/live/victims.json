@@ -1,8 +1,36 @@
 {
- "last_updated": "2026-12-24T21:36:55.622Z",
+ "last_updated": "2026-12-25T01:54:04.937Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "UniNet",
+   "group": "Vexy Ransomware",
+   "discovered": "2026-12-24T23:29:25.393408+00:00",
+   "attackdate": "2026-12-24T16:00:32+00:00",
+   "country": "ID",
+   "activity": "Education",
+   "website": "tus.net.id",
+   "description": "Thai government office that runs the national education and research network for universities and colleges.",
+   "permalink": "https://www.ransomware.live/id/VW5pTmV0QFZleHkgUmFuc29td2FyZQ",
+   "press": "",
+   "infostealer": true,
+   "id": "VW5pTmV0QFZleHkgUmFuc29td2FyZQ"
+  },
+  {
+   "victim": "AAR CORP",
+   "group": "Falcon",
+   "discovered": "2026-12-24T23:22:42.999081+00:00",
+   "attackdate": "2026-12-24T23:22:22.563245+00:00",
+   "country": "US",
+   "activity": "Government & Defense",
+   "website": "",
+   "description": "Aerospace & Defense - (NYSE: AIR) - You have now been given a final deadline to reach out to our Tox. Failure to respond will result in the publication of your data.Consider this your final warning.",
+   "permalink": "https://www.ransomware.live/id/QUFSIENPUlBARmFsY29u",
+   "press": "",
+   "infostealer": false,
+   "id": "QUFSIENPUlBARmFsY29u"
+  },
   {
    "victim": "Erotikk1.no",
    "group": "Whitearmor",
@@ -1374,34 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "QkkgTWFuYWdlbWVudCBHbWJIQGF1cm9yYQ"
-  },
-  {
-   "victim": "Adecco Group AG",
-   "group": "Falcon",
-   "discovered": "2026-12-23T09:22:33.538527+00:00",
-   "attackdate": "2026-12-23T09:22:15.319277+00:00",
-   "country": "CH",
-   "activity": "Professional Services",
-   "website": "",
-   "description": "Industrials - (SIX: ADEN) - You have now been given a final deadline to reach out to our Tox. Failure to respond will result in the publication of your data.Consider this your final warning.",
-   "permalink": "https://www.ransomware.live/id/QWRlY2NvIEdyb3VwIEFHQEZhbGNvbg",
-   "press": "",
-   "infostealer": false,
-   "id": "QWRlY2NvIEdyb3VwIEFHQEZhbGNvbg"
-  },
-  {
-   "victim": "Neurocrine Biosciences, Inc",
-   "group": "Falcon",
-   "discovered": "2026-12-23T09:21:56.597046+00:00",
-   "attackdate": "2026-12-23T09:21:37.711565+00:00",
-   "country": "US",
-   "activity": "Healthcare",
-   "website": "",
-   "description": "Healthcare - (NASDAQ: NBIX) - You have now been given a final deadline to reach out to our Tox. Failure to respond will result in the publication of your data.Consider this your final warning.",
-   "permalink": "https://www.ransomware.live/id/TmV1cm9jcmluZSBCaW9zY2llbmNlcywgSW5jQEZhbGNvbg",
-   "press": "",
-   "infostealer": false,
-   "id": "TmV1cm9jcmluZSBCaW9zY2llbmNlcywgSW5jQEZhbGNvbg"
   }
  ]
 }
