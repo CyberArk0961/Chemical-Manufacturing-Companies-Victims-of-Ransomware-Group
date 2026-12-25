@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-24T21:36:55.636Z",
+ "last_updated": "2026-12-25T09:04:21.397Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 1851,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 161,
+ "chemical_matches": 160,
  "victims": [
+  {
+   "victim": "Mantina Quarries and Mantina Concrete",
+   "group": "incransom",
+   "discovered": "2026-12-25T08:10:05.929163+00:00",
+   "attackdate": "2026-12-25T07:14:00+00:00",
+   "country": "AU",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete\r\nWE HAS COLLECTED SUCH DATA AS: \r\n- Confidential documents \r\n- Clients Data \r\n- NDA \r\n- Financial data \r\n- Operations \r\n- Corporate data \r\n- Business Agreements \r\n- Development",
+   "permalink": "https://www.ransomware.live/id/TWFudGluYSBRdWFycmllcyBhbmQgTWFudGluYSBDb25jcmV0ZUBpbmNyYW5zb20",
+   "press": "",
+   "infostealer": false,
+   "id": "TWFudGluYSBRdWFycmllcyBhbmQgTWFudGluYSBDb25jcmV0ZUBpbmNyYW5zb20",
+   "chemical": false
+  },
   {
    "victim": "Adient US LLC",
    "group": "Eclipse",
@@ -187,21 +202,6 @@
    "infostealer": false,
    "id": "Qi5vbmUgRnVybml0dXJlIENvLiwgTHRkQHJhbnNvbWhvdXNl",
    "chemical": false
-  },
-  {
-   "victim": "DVA International GmbH",
-   "group": "aurora",
-   "discovered": "2026-12-23T10:52:53.128103+00:00",
-   "attackdate": "2026-12-23T00:00:00+00:00",
-   "country": "DE",
-   "activity": "Other",
-   "website": "DVA International GmbH",
-   "description": "[manufacturer] DVA Group — legally DVA International GmbH, commercial register HRB 100926 of the Hamburg District Court, VAT ID DE814886292 — is a family-owned global chemical company founded in 1968 by Detlef von Appen and headquartered at Valentinskamp 70 / EMPORIO, 20355 Hamburg, Germany, under Managing Directors Matthias Damm and Peter Zimmermann. The group operates four divisions — DVA Agro (crop protection, crop nutrition incl. the proprietary Incentia™ technology, bio-products, adjuvants), DVA Plastics (engineering thermoplastics distribution), DVA Health & Nutrition (food additives, ph",
-   "permalink": "https://www.ransomware.live/id/RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE",
-   "press": "",
-   "infostealer": false,
-   "id": "RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE",
-   "chemical": true
   },
   {
    "victim": "Thomson Linear",
