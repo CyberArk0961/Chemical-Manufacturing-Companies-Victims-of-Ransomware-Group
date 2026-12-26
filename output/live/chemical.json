@@ -1,13 +1,43 @@
 {
- "last_updated": "2026-12-26T15:19:27.560Z",
+ "last_updated": "2026-12-26T19:44:27.073Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1869,
+ "count": 1871,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 163,
+ "chemical_matches": 165,
  "victims": [
+  {
+   "victim": "RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH",
+   "group": "payload",
+   "discovered": "2026-12-26T17:47:04.452337+00:00",
+   "attackdate": "2026-12-26T17:46:32.586419+00:00",
+   "country": "DE",
+   "activity": "Manufacturing",
+   "website": "uhlig.eu",
+   "description": "RKM-Arens Anlagenbau GmbH is a German engineering and plant construction company specializing in the design, manufacturing and installation of industrial plants, piping systems, boiler equipment and steel structures.  Uhlig Wel-Cor GmbH is a German manufacturer specializing in welded and clad pipes, corrosion- and erosion-resistant coatings, and components for industrial boilers and power generation facilities.",
+   "permalink": "https://www.ransomware.live/id/UktNLUFyZW5zIEFubGFnZW5iYXUgR21iSCArIFVobGlnIFdlbC1Db3IgR21iSEBwYXlsb2Fk",
+   "press": "",
+   "infostealer": false,
+   "id": "UktNLUFyZW5zIEFubGFnZW5iYXUgR21iSCArIFVobGlnIFdlbC1Db3IgR21iSEBwYXlsb2Fk",
+   "chemical": true
+  },
+  {
+   "victim": "Lahntechnik GmbH",
+   "group": "payload",
+   "discovered": "2026-12-26T17:46:13.934407+00:00",
+   "attackdate": "2026-12-26T17:45:41.783986+00:00",
+   "country": "DE",
+   "activity": "Manufacturing",
+   "website": "lahntechnik.de",
+   "description": "Lahntechnik GmbH is a German industrial company founded in 1958 and headquartered in Nassau, Germany. It specializes in the design and manufacture of customized industrial cooling systems, chillers, and process cooling solutions. The company produces approximately 14,000 cooling systems annually, serving more than 30 industries, including automotive, metallurgy, chemical, and medical technology.",
+   "permalink": "https://www.ransomware.live/id/TGFobnRlY2huaWsgR21iSEBwYXlsb2Fk",
+   "press": "",
+   "infostealer": false,
+   "id": "TGFobnRlY2huaWsgR21iSEBwYXlsb2Fk",
+   "chemical": true
+  },
   {
    "victim": "Cognex Corporation",
    "group": "takahashi",
