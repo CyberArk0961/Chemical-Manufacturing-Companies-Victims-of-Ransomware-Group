@@ -1,8 +1,22 @@
 {
- "last_updated": "2026-12-26T01:49:10.493Z",
+ "last_updated": "2026-12-26T08:42:47.203Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "ROLAND BERGER",
+   "group": "Sanguis",
+   "discovered": "2026-12-26T06:55:59.191378+00:00",
+   "attackdate": "2026-12-26T06:55:43.414074+00:00",
+   "country": "DE",
+   "activity": "Professional Services",
+   "website": "",
+   "description": "CASE-16. 56 employee contacts Â· 246 named client and partner references Â· 64 service pages Â· 212 open postings Â· 95 media files Â· 563 employee name slugs Sector: Strategy consulting. Records: 1,236. Ransom ask: $150,000 (XMR). Status: open. Claimed data: content system: Directus CMS â public originals path; records: 1,236 items Â· 58.4 MB media; contacts: 56 staff (53 e-mails Â· 55 phones) Â· 117 unified rows; client references: 246 named â banks, PE, corporates, public bodies; recruitment: 212 postings Â· 42 recruiter names Â· Munich 42 Â· Amsterdam 22 Â· Paris 10; mappings: 229 topi",
+   "permalink": "https://www.ransomware.live/id/Uk9MQU5EIEJFUkdFUkBTYW5ndWlz",
+   "press": "",
+   "infostealer": false,
+   "id": "Uk9MQU5EIEJFUkdFUkBTYW5ndWlz"
+  },
   {
    "victim": "Hamilton Insurance Group",
    "group": "everest",
@@ -1388,20 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "Q29uZHVlbnQgSW5jb3Jwb3JhdGVkQEZhbGNvbg"
-  },
-  {
-   "victim": "R...",
-   "group": "SilentRansomGroup",
-   "discovered": "2026-12-24T16:48:21.280991+00:00",
-   "attackdate": "2026-12-24T16:48:15.146391+00:00",
-   "country": "",
-   "activity": "Not Found",
-   "website": "",
-   "description": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active).",
-   "permalink": "https://www.ransomware.live/id/Ui4uLkBTaWxlbnRSYW5zb21Hcm91cA",
-   "press": "",
-   "infostealer": false,
-   "id": "Ui4uLkBTaWxlbnRSYW5zb21Hcm91cA"
   }
  ]
 }
