@@ -1,8 +1,22 @@
 {
- "last_updated": "2026-12-27T02:37:29.596Z",
+ "last_updated": "2026-12-27T09:29:17.802Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "T** G****",
+   "group": "Paradox",
+   "discovered": "2026-12-27T04:56:32.249476+00:00",
+   "attackdate": "2026-12-27T04:56:17.150735+00:00",
+   "country": "",
+   "activity": "Not Found",
+   "website": "",
+   "description": "Final strike.",
+   "permalink": "https://www.ransomware.live/id/VCoqIEcqKioqQFBhcmFkb3g",
+   "press": "",
+   "infostealer": false,
+   "id": "VCoqIEcqKioqQFBhcmFkb3g"
+  },
   {
    "victim": "Dentons Sirote",
    "group": "RX00RX",
@@ -1388,20 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "Um9tYXNjbyBHcm91cEB0aGVnZW50bGVtZW4"
-  },
-  {
-   "victim": "Aluminum Blanking Company",
-   "group": "qilin",
-   "discovered": "2026-12-25T14:11:04.618523+00:00",
-   "attackdate": "2026-12-25T00:00:00+00:00",
-   "country": "US",
-   "activity": "Manufacturing",
-   "website": "albl.com",
-   "description": "N/A",
-   "permalink": "https://www.ransomware.live/id/QWx1bWludW0gQmxhbmtpbmcgQ29tcGFueUBxaWxpbg",
-   "press": "",
-   "infostealer": false,
-   "id": "QWx1bWludW0gQmxhbmtpbmcgQ29tcGFueUBxaWxpbg"
   }
  ]
 }
