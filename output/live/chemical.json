@@ -1,13 +1,43 @@
 {
- "last_updated": "2026-12-28T01:12:30.565Z",
+ "last_updated": "2026-12-28T19:09:25.710Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1886,
+ "count": 1888,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 168,
  "victims": [
+  {
+   "victim": "REMASA",
+   "group": "payload",
+   "discovered": "2026-12-28T12:59:27.284552+00:00",
+   "attackdate": "2026-12-28T12:58:19.826575+00:00",
+   "country": "ES",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "REMASA is a Spanish family-owned construction and property development company based in Almería, established in 1969. The company specializes in residential construction, building renovation and refurbishment, commercial property rentals, and the development of its own residential projects.",
+   "permalink": "https://www.ransomware.live/id/UkVNQVNBQHBheWxvYWQ",
+   "press": "",
+   "infostealer": false,
+   "id": "UkVNQVNBQHBheWxvYWQ",
+   "chemical": false
+  },
+  {
+   "victim": "BMB Gesellschaft für Materialprüfung mbH",
+   "group": "payload",
+   "discovered": "2026-12-28T11:48:03.334356+00:00",
+   "attackdate": "2026-12-28T11:46:59.026568+00:00",
+   "country": "DE",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "BMB Gesellschaft für Materialprüfung mbH is a German company specializing in non-destructive testing (NDT) of materials and industrial components, established in 1985. It offers a range of inspection methods, including X-ray testing, computed tomography (CT), and ultrasonic testing, serving industries such as automotive, aerospace, and rail. BMB also provides technical consulting, testing equipment services, and quality assurance solutions at its own facilities and directly at customer production sites.",
+   "permalink": "https://www.ransomware.live/id/Qk1CIEdlc2VsbHNjaGFmdCBmw7xyIE1hdGVyaWFscHLDvGZ1bmcgbWJIQHBheWxvYWQ",
+   "press": "",
+   "infostealer": false,
+   "id": "Qk1CIEdlc2VsbHNjaGFmdCBmw7xyIE1hdGVyaWFscHLDvGZ1bmcgbWJIQHBheWxvYWQ",
+   "chemical": false
+  },
   {
    "victim": "Premier Stoneworks",
    "group": "qilin",
