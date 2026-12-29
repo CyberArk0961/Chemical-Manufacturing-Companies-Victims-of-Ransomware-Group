@@ -1,13 +1,43 @@
 {
- "last_updated": "2026-12-29T18:05:15.958Z",
+ "last_updated": "2026-12-29T23:42:27.176Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1891,
+ "count": 1893,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 169,
  "victims": [
+  {
+   "victim": "Dorsey Trailer",
+   "group": "Dark Project",
+   "discovered": "2026-12-29T21:21:37.680531+00:00",
+   "attackdate": "2026-12-29T20:42:51.994334+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "dorseytrailer.net",
+   "description": "About Dorsey Trailer Dorsey Trailer has been dedicated to manufacturing durable trailers for over 100 years, making it the fastest growing platform trailer manufacturer in the United States. The company offers a wide range of products including steel trailers, combo trailers, chip vans, and lowboys, all built with high-quality materials and craftsmanship in Elba, Alabama. Dorsey serves a diverse clientele through a dedicated dealer network, ensuring customer satisfaction and quality in every step of the manufacturing process. Due to cyberattack on Dorsey Trailer more than 154 Gb of company per",
+   "permalink": "https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0",
+   "press": "",
+   "infostealer": false,
+   "id": "RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0",
+   "chemical": false
+  },
+  {
+   "victim": "Howard McCray",
+   "group": "Dark Project",
+   "discovered": "2026-12-29T20:22:31.162995+00:00",
+   "attackdate": "2026-12-29T15:18:34.773440+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "www.howardmccray.com",
+   "description": "About Howard McCray Howard McCray is a manufacturer of commercial refrigeration products that specializes in product display solutions for various market segments including supermarkets, convenience stores, foodservice, education, and retail markets. With over 136 years of experience, the company offers a wide range of equipment such as service cases, reach-in refrigerators, and open merchandisers designed to meet the needs of its clients. The company prides itself on its customization, reliability, and the ability to provide seamless display solutions. Founded in 1887, Howard McCray has a ric",
+   "permalink": "https://www.ransomware.live/id/SG93YXJkIE1jQ3JheUBEYXJrIFByb2plY3Q",
+   "press": "",
+   "infostealer": false,
+   "id": "SG93YXJkIE1jQ3JheUBEYXJrIFByb2plY3Q",
+   "chemical": false
+  },
   {
    "victim": "Teadit North America",
    "group": "thegentlemen",
