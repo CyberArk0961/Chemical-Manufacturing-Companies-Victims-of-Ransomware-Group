@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-28T19:09:25.710Z",
+ "last_updated": "2026-12-29T02:27:10.047Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 1888,
  "months": 12,
@@ -12402,7 +12402,7 @@
    "victim": "Platinum Group",
    "group": "play",
    "discovered": "2026-08-06T19:55:43.174560+00:00",
-   "attackdate": "2026-08-06T19:55:24.729498+00:00",
+   "attackdate": "2026-07-31T00:00:00+00:00",
    "country": "US",
    "activity": "Manufacturing",
    "website": "www.platinum-grp.com",
