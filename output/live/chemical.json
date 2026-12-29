@@ -1,13 +1,133 @@
 {
- "last_updated": "2026-12-29T10:04:05.060Z",
+ "last_updated": "2026-12-29T18:05:15.958Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1888,
+ "count": 1891,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 168,
+ "chemical_matches": 169,
  "victims": [
+  {
+   "victim": "Teadit North America",
+   "group": "thegentlemen",
+   "discovered": "2026-12-29T15:07:31.083994+00:00",
+   "attackdate": "2026-12-27T23:26:18+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "teadit.com",
+   "description": "Teadit.com Teadit North America, the Pasadena, Texas arm of the Brazilian-owned Teadit Group, makes gaskets, compression packing and sealing products at a 190,000 sq ft plant plus a Geismar, Louisiana service center, both ISO 9001 certified. The group began in Rio de Janeiro in 1958 and today runs six plants, in Brazil, the United States, Austria, Argentina and India, with 59,000 m² under roof, more than 20 patents and customers in over 50 countries. Group chief operating officer Chris Day and TNA president and CEO Robbie Riggs lead a team of roughly 125 people; the group has about 70% of the ",
+   "permalink": "https://www.ransomware.live/id/VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu",
+   "press": "",
+   "infostealer": true,
+   "id": "VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu",
+   "chemical": false
+  },
+  {
+   "victim": "ams OSRAM",
+   "group": "thegentlemen",
+   "discovered": "2026-12-29T15:06:28.949139+00:00",
+   "attackdate": "2026-12-28T19:57:20+00:00",
+   "country": "AT",
+   "activity": "Manufacturing",
+   "website": "ams-osram.com",
+   "description": "ams-osram.com ams OSRAM (SIX: AMS), based in Premstätten, Austria with co-headquarters in Munich, fuses the 1981-founded ams with OSRAM, whose brand turns 120 in 2026; Aldo Kamper is CEO and Rainer Irle CFO, and it employs about 18,500 people. 2025 revenue was €3.32bn (-3%) with an 18.3% adjusted EBITDA margin; Q3 2026 revenue was €829m with a 16.3% margin, while the €372m gain on selling the non-optical sensor business to Infineon lifted reported net income to €319m. Net debt fell to €883m from €1.58bn a year earlier, and the Simplify programme targets €200m of extra savings by 2028. A €570m ",
+   "permalink": "https://www.ransomware.live/id/YW1zIE9TUkFNQHRoZWdlbnRsZW1lbg",
+   "press": "",
+   "infostealer": true,
+   "id": "YW1zIE9TUkFNQHRoZWdlbnRsZW1lbg",
+   "chemical": false
+  },
+  {
+   "victim": "Vishay",
+   "group": "thegentlemen",
+   "discovered": "2026-12-29T15:06:08.479402+00:00",
+   "attackdate": "2026-12-28T20:04:50+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "vishay.com",
+   "description": "vishay.com Vishay Intertechnology (NYSE: VSH), founded in 1962 by Felix Zandman, makes discrete semiconductors and passive components and employs 22,600 people; Joel Smejkal has led since 2023 and the Zandman family holds 44% of the voting power. 2025 revenue was $3.07bn (+4.5%) but gross margin fell to 19.4% with a $9m net loss; 9M 2026 revenue rose 19% to $2.71bn and Q3 set a record $979m, up 24%, with a 25.5% gross margin, $0.37 EPS and a 1.29 book-to-bill. Q4 guidance is $990m at a 26% gross margin, near the target of 30-33% under the Vishay 3.0 plan. Capacity spending tops $900m since 202",
+   "permalink": "https://www.ransomware.live/id/VmlzaGF5QHRoZWdlbnRsZW1lbg",
+   "press": "",
+   "infostealer": true,
+   "id": "VmlzaGF5QHRoZWdlbnRsZW1lbg",
+   "chemical": false
+  },
+  {
+   "victim": "Siliconware Precision Industries",
+   "group": "thegentlemen",
+   "discovered": "2026-12-29T15:05:47.706255+00:00",
+   "attackdate": "2026-12-28T19:58:56+00:00",
+   "country": "TW",
+   "activity": "Manufacturing",
+   "website": "spil.com.tw",
+   "description": "spil.com.tw Siliconware Precision Industries (SPIL) of Taichung, founded in May 1984, has been a wholly owned unit of ASE Technology Holding since the 2018 share exchange that delisted it from Taipei and Nasdaq; chairman and CEO C.W. Tsai leads 32,000 employees. It operates plants in Taichung, Changhua, Yunlin, Hsinchu and Tainan and stopped publishing standalone results in March 2024; its last published sales were NT$113.2bn for 2023. SPIL has invested some NT$200bn over two years, including NT$100bn at Douliu for CoWoS from 2028, and bought five factories in 2026. NVIDIA in October targeted ",
+   "permalink": "https://www.ransomware.live/id/U2lsaWNvbndhcmUgUHJlY2lzaW9uIEluZHVzdHJpZXNAdGhlZ2VudGxlbWVu",
+   "press": "",
+   "infostealer": true,
+   "id": "U2lsaWNvbndhcmUgUHJlY2lzaW9uIEluZHVzdHJpZXNAdGhlZ2VudGxlbWVu",
+   "chemical": false
+  },
+  {
+   "victim": "ASE Technology Holding",
+   "group": "thegentlemen",
+   "discovered": "2026-12-29T15:05:26.616902+00:00",
+   "attackdate": "2026-12-28T19:51:58+00:00",
+   "country": "TW",
+   "activity": "Manufacturing",
+   "website": "aseglobal.com",
+   "description": "aseglobal.com  ASE Technology Holding (TWSE: 3711, NYSE: ASX) of Kaohsiung, Taiwan, formed in 2018 from the merger of ASE and SPIL, is the world's largest chip packaging and test company, with about 119,000 employees across Taiwan, China, Korea, Japan, Malaysia and Vietnam. Chairman Jason C.S. Chang, president Richard H.P. Chang and COO Tien Wu run it with CFO Joseph Tung; insiders hold about a quarter of the shares. 2025 revenue was NT$645bn ($20.6bn) with net income of NT$40bn. Q3 2026 revenue jumped 45% to NT$244bn as ATM gross margin reached 30.6%, and November sales hit a record NT$95bn. ",
+   "permalink": "https://www.ransomware.live/id/QVNFIFRlY2hub2xvZ3kgSG9sZGluZ0B0aGVnZW50bGVtZW4",
+   "press": "",
+   "infostealer": true,
+   "id": "QVNFIFRlY2hub2xvZ3kgSG9sZGluZ0B0aGVnZW50bGVtZW4",
+   "chemical": false
+  },
+  {
+   "victim": "Amkor Technology",
+   "group": "thegentlemen",
+   "discovered": "2026-12-29T15:05:05.800666+00:00",
+   "attackdate": "2026-12-28T19:49:28+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "amkor.com",
+   "description": "amkor.com Amkor Technology (NASDAQ: AMKR) of Tempe, Arizona, founded in 1968, is the largest US-based chip packaging and test contractor and the world's No. 2 OSAT, with about 30,800 staff and plants in Korea, Taiwan, China, Malaysia, Vietnam, Japan and Portugal. CEO Kevin Engel, in post since January 2026, and CFO Megan Faust run it; the Kim family holds 49.5%. 2025 revenue was $6.71bn (+6%) with EPS of $1.50, while 9M 2026 revenue reached $5.57bn (+16%) and Q3 gross margin expanded to 18.3% from 14.3%. NVIDIA has signed $3bn of multi-year prepayments for Arizona and Korean capacity, TSMC a 1",
+   "permalink": "https://www.ransomware.live/id/QW1rb3IgVGVjaG5vbG9neUB0aGVnZW50bGVtZW4",
+   "press": "",
+   "infostealer": true,
+   "id": "QW1rb3IgVGVjaG5vbG9neUB0aGVnZW50bGVtZW4",
+   "chemical": false
+  },
+  {
+   "victim": "TSMC",
+   "group": "thegentlemen",
+   "discovered": "2026-12-29T15:03:50.481450+00:00",
+   "attackdate": "2026-12-28T00:00:00+00:00",
+   "country": "TW",
+   "activity": "Manufacturing",
+   "website": "tsmc.com",
+   "description": "tsmc.com TSMC (TWSE: 2330, NYSE: TSM), founded in 1987 in Hsinchu by Morris Chang and led by chairman and CEO C.C. Wei, is the world's largest contract chipmaker with 90,557 employees. 2025 revenue was $122.4bn (+36%) with a 59.9% gross margin and $55.2bn net income; Q3 2026 revenue jumped 41% to $46.7bn, with 2nm at 8% of wafer sales, HPC at 68% of revenue and a 51.1% net margin. Q4 guidance is $52.3-54.3bn and full-year 2026 growth was raised to about 44%, with capex of $60-64bn after October-November sales ran 60-64% above last year. CoWoS packaging is in production at 5.5 reticle sizes, N2",
+   "permalink": "https://www.ransomware.live/id/VFNNQ0B0aGVnZW50bGVtZW4",
+   "press": "",
+   "infostealer": true,
+   "id": "VFNNQ0B0aGVnZW50bGVtZW4",
+   "chemical": false
+  },
+  {
+   "victim": "SIRA KVINA",
+   "group": "Sanguis",
+   "discovered": "2026-12-29T11:56:47.521879+00:00",
+   "attackdate": "2026-12-29T11:56:28.120506+00:00",
+   "country": "NO",
+   "activity": "Energy & Utilities",
+   "website": "",
+   "description": "CASE-17. 9 hydropower plants · 16 turbines · 38,320 signals · 37,566 live attributes · 172,591 rows · 69.1 MB raw Sector: Hydropower / SCADA. Records: 172,591. Ransom ask: 69.1 MB (XMR). Status: open. Claimed data: system: Production SCADA historian — PostgreSQL 15.5 on Windows, full FDB signal layer; reach: Anonymous dashboard access → live read-only database session; volume: 37 files · 172,591 rows · 69,112,310 bytes raw JSONL; shape: Full dumps of 33 tables · 515-column schema · 4 × 800-row samples from the large hypertables; content: Real plants, turbines, generation units · KDU / VERN / S",
+   "permalink": "https://www.ransomware.live/id/U0lSQSBLVklOQUBTYW5ndWlz",
+   "press": "",
+   "infostealer": false,
+   "id": "U0lSQSBLVklOQUBTYW5ndWlz",
+   "chemical": true
+  },
   {
    "victim": "REMASA",
    "group": "payload",
@@ -19329,21 +19449,6 @@
    "chemical": false
   },
   {
-   "victim": "baldinger-ag.ch",
-   "group": "apt73",
-   "discovered": "2026-04-27T16:53:05.567205+00:00",
-   "attackdate": "2026-04-27T16:52:44.172871+00:00",
-   "country": "CH",
-   "activity": "Manufacturing",
-   "website": "baldinger-ag.ch",
-   "description": "Since 1970, Baldinger Fahrzeugbau has stood for continuous innovation and the highest quality. We...",
-   "permalink": "https://www.ransomware.live/id/YmFsZGluZ2VyLWFnLmNoQGFwdDcz",
-   "press": "",
-   "infostealer": false,
-   "id": "YmFsZGluZ2VyLWFnLmNoQGFwdDcz",
-   "chemical": false
-  },
-  {
    "victim": "isosl.be",
    "group": "apt73",
    "discovered": "2026-04-27T16:43:06.963107+00:00",
@@ -20604,7 +20709,7 @@
    "chemical": true
   },
   {
-   "victim": "Scholle IPN - 1.7 TB Data",
+   "victim": "Scholle IPN",
    "group": "coinbasecartel",
    "discovered": "2026-04-08T17:18:29.121335+00:00",
    "attackdate": "2026-04-08T17:18:09.805168+00:00",
@@ -20612,10 +20717,10 @@
    "activity": "Manufacturing",
    "website": "scholleipn.com",
    "description": "[AI generated] Scholle IPN is a global packaging manufacturer headquartered in the United States. The company specializes in flexible packaging solutions, including bag-in-box systems, spouted pouches, and aseptic packaging. It serves industries such as food and beverage, chemicals, and industrial markets. Scholle IPN operates manufacturing facilities across multiple countries and is recognized for its innovations in liquid and semi-liquid product packaging.",
-   "permalink": "https://www.ransomware.live/id/U2Nob2xsZSBJUE4gLSAxLjcgVEIgRGF0YUBjb2luYmFzZWNhcnRlbA",
+   "permalink": "https://www.ransomware.live/id/U2Nob2xsZSBJUE5AY29pbmJhc2VjYXJ0ZWw",
    "press": "",
    "infostealer": true,
-   "id": "U2Nob2xsZSBJUE4gLSAxLjcgVEIgRGF0YUBjb2luYmFzZWNhcnRlbA",
+   "id": "U2Nob2xsZSBJUE5AY29pbmJhc2VjYXJ0ZWw",
    "chemical": true
   },
   {
@@ -21081,21 +21186,6 @@
    "press": "",
    "infostealer": false,
    "id": "QmVybmluZyAmIFPDtmhuZSBHbWJIQEFpTG9jaw",
-   "chemical": false
-  },
-  {
-   "victim": "RAKS Sp. z o.o. b Leaked",
-   "group": "coinbasecartel",
-   "discovered": "2026-04-02T15:27:53.934817+00:00",
-   "attackdate": "2026-04-02T15:27:32.627595+00:00",
-   "country": "PL",
-   "activity": "Manufacturing",
-   "website": "raks.pl",
-   "description": "[AI generated] N/A",
-   "permalink": "https://www.ransomware.live/id/UkFLUyBTcC4geiBvLm8uIGIgTGVha2VkQGNvaW5iYXNlY2FydGVs",
-   "press": "",
-   "infostealer": true,
-   "id": "UkFLUyBTcC4geiBvLm8uIGIgTGVha2VkQGNvaW5iYXNlY2FydGVs",
    "chemical": false
   },
   {
@@ -22506,21 +22596,6 @@
    "press": "",
    "infostealer": false,
    "id": "QmlvZ2VsQHFpbGlu",
-   "chemical": false
-  },
-  {
-   "victim": "ATG - New samples added",
-   "group": "coinbasecartel",
-   "discovered": "2026-03-15T02:10:32.807050+00:00",
-   "attackdate": "2026-03-15T02:10:14.247753+00:00",
-   "country": "SE",
-   "activity": "Manufacturing",
-   "website": "atg.se",
-   "description": "[AI generated] N/A",
-   "permalink": "https://www.ransomware.live/id/QVRHIC0gTmV3IHNhbXBsZXMgYWRkZWRAY29pbmJhc2VjYXJ0ZWw",
-   "press": "",
-   "infostealer": true,
-   "id": "QVRHIC0gTmV3IHNhbXBsZXMgYWRkZWRAY29pbmJhc2VjYXJ0ZWw",
    "chemical": false
   },
   {
@@ -25839,21 +25914,6 @@
    "chemical": false
   },
   {
-   "victim": "Platinum Drywall Inc",
-   "group": "dragonforce",
-   "discovered": "2026-02-05T23:01:21.121845+00:00",
-   "attackdate": "2026-02-05T21:56:40.289788+00:00",
-   "country": "US",
-   "activity": "Manufacturing",
-   "website": "www.platinumdrywall.net",
-   "description": "Platinum Drywall has been providing drywall and framing services to commercial construction companies since 2001.  They specialize in metal framing and truss systems and acoustic applications for commercial projects. Their services include: Drywall Installation Acoustic Ceilings Insulation Wall Systems Fire and Soundproofing Joint Compound Finishing Tenant Improvements Metal Stud Framing Metal Roof Trusses Load-Bearing Metal Stud Systems Hollow Metal Door Frames Metal Support Drywall",
-   "permalink": "https://www.ransomware.live/id/UGxhdGludW0gRHJ5d2FsbCBJbmNAZHJhZ29uZm9yY2U",
-   "press": "",
-   "infostealer": false,
-   "id": "UGxhdGludW0gRHJ5d2FsbCBJbmNAZHJhZ29uZm9yY2U",
-   "chemical": false
-  },
-  {
    "victim": "Heavy Motions Inc",
    "group": "dragonforce",
    "discovered": "2026-02-05T23:00:23.288732+00:00",
@@ -25869,7 +25929,7 @@
    "chemical": false
   },
   {
-   "victim": "https://www.platinumdrywall.com/",
+   "victim": "Platinum Drywall Inc",
    "group": "dragonforce",
    "discovered": "2026-02-05T22:24:54.564271+00:00",
    "attackdate": "2026-02-05T21:56:40.289788+00:00",
@@ -25877,10 +25937,10 @@
    "activity": "Manufacturing",
    "website": "www.platinumdrywall.net",
    "description": "Platinum Drywall has been providing drywall and framing services to commercial construction companies since 2001.  They specialize in metal framing and truss systems and acoustic applications for commercial projects. Their services include: Drywall Installation Acoustic Ceilings Insulation Wall Systems Fire and Soundproofing Joint Compound Finishing Tenant Improvements Metal Stud Framing Metal Roof Trusses Load-Bearing Metal Stud Systems Hollow Metal Door Frames Metal Support Drywall",
-   "permalink": "https://www.ransomware.live/id/aHR0cHM6Ly93d3cucGxhdGludW1kcnl3YWxsLmNvbS9AZHJhZ29uZm9yY2U",
+   "permalink": "https://www.ransomware.live/id/UGxhdGludW0gRHJ5d2FsbCBJbmNAZHJhZ29uZm9yY2U",
    "press": "",
    "infostealer": false,
-   "id": "aHR0cHM6Ly93d3cucGxhdGludW1kcnl3YWxsLmNvbS9AZHJhZ29uZm9yY2U",
+   "id": "UGxhdGludW0gRHJ5d2FsbCBJbmNAZHJhZ29uZm9yY2U",
    "chemical": false
   },
   {
@@ -27336,21 +27396,6 @@
    "press": "",
    "infostealer": false,
    "id": "U2Ftc29uIEVxdWlwbWVudEB0ZW5ndQ",
-   "chemical": false
-  },
-  {
-   "victim": "Klüber Elektroanlagenbau",
-   "group": "payoutsking",
-   "discovered": "2026-01-14T21:40:48.047801+00:00",
-   "attackdate": "2025-11-17T00:00:00+00:00",
-   "country": "DE",
-   "activity": "Manufacturing",
-   "website": "klueber-elektro.de",
-   "description": "[AI generated] N/A",
-   "permalink": "https://www.ransomware.live/id/S2zDvGJlciBFbGVrdHJvYW5sYWdlbmJhdUBwYXlvdXRza2luZw",
-   "press": "",
-   "infostealer": false,
-   "id": "S2zDvGJlciBFbGVrdHJvYW5sYWdlbmJhdUBwYXlvdXRza2luZw",
    "chemical": false
   },
   {
