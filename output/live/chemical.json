@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-29T23:42:27.176Z",
+ "last_updated": "2026-12-30T03:46:01.695Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1893,
+ "count": 1894,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 169,
  "victims": [
+  {
+   "victim": "Fujifilm",
+   "group": "Climax Inc",
+   "discovered": "2026-12-30T00:21:50.733085+00:00",
+   "attackdate": "2026-12-23T00:00:00+00:00",
+   "country": "JP",
+   "activity": "Manufacturing",
+   "website": "global.fujifilm.com",
+   "description": "Sector: Manufacturer",
+   "permalink": "https://www.ransomware.live/id/RnVqaWZpbG1AQ2xpbWF4IEluYw",
+   "press": "",
+   "infostealer": false,
+   "id": "RnVqaWZpbG1AQ2xpbWF4IEluYw",
+   "chemical": false
+  },
   {
    "victim": "Dorsey Trailer",
    "group": "Dark Project",
