@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-30T03:46:01.695Z",
+ "last_updated": "2026-12-30T11:21:06.493Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 1894,
  "months": 12,
@@ -15,11 +15,11 @@
    "attackdate": "2026-12-23T00:00:00+00:00",
    "country": "JP",
    "activity": "Manufacturing",
-   "website": "global.fujifilm.com",
+   "website": "fujifilm.com",
    "description": "Sector: Manufacturer",
    "permalink": "https://www.ransomware.live/id/RnVqaWZpbG1AQ2xpbWF4IEluYw",
    "press": "",
-   "infostealer": false,
+   "infostealer": true,
    "id": "RnVqaWZpbG1AQ2xpbWF4IEluYw",
    "chemical": false
   },
