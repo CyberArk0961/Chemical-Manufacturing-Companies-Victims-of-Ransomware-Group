@@ -1,13 +1,28 @@
 {
- "last_updated": "2026-12-30T11:21:06.493Z",
+ "last_updated": "2026-12-30T18:44:14.044Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1894,
+ "count": 1895,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 169,
  "victims": [
+  {
+   "victim": "Origin Cranes Group Pty Ltd",
+   "group": "NullSet",
+   "discovered": "2026-12-30T11:59:34.564182+00:00",
+   "attackdate": "2026-12-23T00:00:00+00:00",
+   "country": "AU",
+   "activity": "Manufacturing",
+   "website": "origincranes.com.au",
+   "description": "Origin Cranes Group Pty Ltd — crane hire / lifting — Australia\n\nPublished.\n\nA 145 GB archive spanning multiple years: client returns and BAS lodgements,\nTFN and ABN records, PAYG summaries and payroll, superannuation, and the\noperational material — lift plans, SWMS, site documentation, contracts and\nrate cards, plant register, operator inductions.\n\nThe estate was encrypted on 23 December. The firm has been contacted and has\nnot settled.\n\nThe operational data is the part that travels. Lift plans and SWMS name the\nsites and the contractors, and prequalification with those clients is audited\nagai",
+   "permalink": "https://www.ransomware.live/id/T3JpZ2luIENyYW5lcyBHcm91cCBQdHkgTHRkQE51bGxTZXQ",
+   "press": "",
+   "infostealer": false,
+   "id": "T3JpZ2luIENyYW5lcyBHcm91cCBQdHkgTHRkQE51bGxTZXQ",
+   "chemical": false
+  },
   {
    "victim": "Fujifilm",
    "group": "Climax Inc",
