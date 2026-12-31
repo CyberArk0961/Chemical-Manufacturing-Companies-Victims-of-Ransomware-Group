@@ -1,8 +1,36 @@
 {
- "last_updated": "2026-12-31T14:55:45.471Z",
+ "last_updated": "2026-12-31T21:25:27.077Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "freshedgefood",
+   "group": "iah6477",
+   "discovered": "2026-12-31T20:57:26.989197+00:00",
+   "attackdate": "2026-12-31T20:57:10.238981+00:00",
+   "country": "US",
+   "activity": "Agriculture and Food Production",
+   "website": "",
+   "description": "Size: 349.6 GiB",
+   "permalink": "https://www.ransomware.live/id/ZnJlc2hlZGdlZm9vZEBpYWg2NDc3",
+   "press": "",
+   "infostealer": false,
+   "id": "ZnJlc2hlZGdlZm9vZEBpYWg2NDc3"
+  },
+  {
+   "victim": "medsimple.com",
+   "group": "Kodot",
+   "discovered": "2026-12-31T16:53:41.490085+00:00",
+   "attackdate": "2026-12-31T16:53:40.507529+00:00",
+   "country": "BR",
+   "activity": "Education",
+   "website": "medsimple.com",
+   "description": "MedSimple.com is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It focuses on helping students learn medical subjects and prepare for residency exams.\n\nThis database contains:\n- User personal information (PII): ~47.8k user profiles including full names, email addresses, ~33.4k phone numbers, profile photo URLs, social media handles, college/graduation details, and ~26.5k event lead registrations (names, emails, referrer emails, IP addresses), plus a separate list",
+   "permalink": "https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA",
+   "press": "",
+   "infostealer": true,
+   "id": "bWVkc2ltcGxlLmNvbUBLb2RvdA"
+  },
   {
    "victim": "WorkWell",
    "group": "Spirals",
@@ -52,7 +80,7 @@
    "attackdate": "2026-12-31T03:04:12.698339+00:00",
    "country": "",
    "activity": "Technology",
-   "website": "",
+   "website": "misterhiwashdry.com",
    "description": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a company called \"Mr.Hi Smart+.\" Providing fabricated details about its industry, operations, or country would risk spreading inaccurate threat intelligence. If you have additional context (such as a parent company, region, website, or sector), I can try to help assess it further.",
    "permalink": "https://www.ransomware.live/id/TXIuSGkgU21hcnQrQGV2ZXJlc3Q",
    "press": "",
@@ -1374,34 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "Q29tcGFueSAjNDI5QE4wbg"
-  },
-  {
-   "victim": "Company #428",
-   "group": "N0n",
-   "discovered": "2026-12-29T04:56:47.654932+00:00",
-   "attackdate": "2026-12-29T04:56:32.539571+00:00",
-   "country": "CL",
-   "activity": "Healthcare",
-   "website": "",
-   "description": "private hospital · Chile | [PENDING EXPOSURE]",
-   "permalink": "https://www.ransomware.live/id/Q29tcGFueSAjNDI4QE4wbg",
-   "press": "",
-   "infostealer": false,
-   "id": "Q29tcGFueSAjNDI4QE4wbg"
-  },
-  {
-   "victim": "Company #427",
-   "group": "N0n",
-   "discovered": "2026-12-29T04:56:13.879637+00:00",
-   "attackdate": "2026-12-29T04:55:55.632370+00:00",
-   "country": "US",
-   "activity": "Healthcare",
-   "website": "",
-   "description": "regional hospital system · United States | [PENDING EXPOSURE]",
-   "permalink": "https://www.ransomware.live/id/Q29tcGFueSAjNDI3QE4wbg",
-   "press": "",
-   "infostealer": false,
-   "id": "Q29tcGFueSAjNDI3QE4wbg"
   }
  ]
 }
