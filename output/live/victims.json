@@ -1,8 +1,50 @@
 {
- "last_updated": "2026-12-31T06:30:36.923Z",
+ "last_updated": "2026-12-31T14:55:45.471Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "WorkWell",
+   "group": "Spirals",
+   "discovered": "2026-12-31T13:03:16.513362+00:00",
+   "attackdate": "2026-12-31T13:03:15.026186+00:00",
+   "country": "",
+   "activity": "Healthcare",
+   "website": "",
+   "description": "WorkWell provides comprehensive occupational medicine solutions.",
+   "permalink": "https://www.ransomware.live/id/V29ya1dlbGxAU3BpcmFscw",
+   "press": "",
+   "infostealer": false,
+   "id": "V29ya1dlbGxAU3BpcmFscw"
+  },
+  {
+   "victim": "profileproducts.com.au",
+   "group": "m3rx",
+   "discovered": "2026-12-31T12:39:01.645962+00:00",
+   "attackdate": "2026-12-31T12:38:12.858650+00:00",
+   "country": "AU",
+   "activity": "Retail & E-Commerce",
+   "website": "profileproducts.com.au",
+   "description": "+61 294764568  , Profile Australia is the leading online destination for photo frames, albums, and wall art in Australia, established in 1977. The company specializes in high-quality timber photo frames and offers a wide range of products including various styles of frames, photo albums, and decorative wall art. Their products are designed to help customers cherish and display their precious memories, catering to both individual consumers and retailers. Profile Australia prides itself on using the finest materials and providing a lifetime warranty on their frames. Stolen: 365 GB. 227,641 Files",
+   "permalink": "https://www.ransomware.live/id/cHJvZmlsZXByb2R1Y3RzLmNvbS5hdUBtM3J4",
+   "press": "",
+   "infostealer": true,
+   "id": "cHJvZmlsZXByb2R1Y3RzLmNvbS5hdUBtM3J4"
+  },
+  {
+   "victim": "tdk.com",
+   "group": "BrainCipher",
+   "discovered": "2026-12-31T08:21:19.602610+00:00",
+   "attackdate": "2026-12-31T08:21:03.370438+00:00",
+   "country": "JP",
+   "activity": "Manufacturing",
+   "website": "tdk.com",
+   "description": "TDK CORP DATA BREACH. 315GB of European operations data leaked including employee emails, salary records, client pricing for Bosch and Continental, intercompany financial transacti...",
+   "permalink": "https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg",
+   "press": "",
+   "infostealer": true,
+   "id": "dGRrLmNvbUBCcmFpbkNpcGhlcg"
+  },
   {
    "victim": "Mr.Hi Smart+",
    "group": "everest",
@@ -109,7 +151,7 @@
    "country": "BR",
    "activity": "Professional Services",
    "website": "arnamarketing.com",
-   "description": "[AI generated] N/A\n\nI don't have reliable, verified information about a company at \"arnamarketing.com.\" Rather than speculate about a specific business entity—including details like its operations, industry positioning, or country—I'd be providing fabricated information, which isn't appropriate for threat intelligence purposes where accuracy matters.\n\nIf you need information on this domain, I'd suggest checking WHOIS records, the website directly, or business registries for verified details.",
+   "description": "ARNA MARKETING DATA BREACH. 1+ TB of healthcare operations data leaked including 160K+ PHI records, medical decision documents, employee salary history, client pricing for Aetna an...",
    "permalink": "https://www.ransomware.live/id/YXJuYW1hcmtldGluZy5jb21AQnJhaW5DaXBoZXI",
    "press": "",
    "infostealer": true,
@@ -1360,48 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "Q29tcGFueSAjNDI3QE4wbg"
-  },
-  {
-   "victim": "Company #426",
-   "group": "N0n",
-   "discovered": "2026-12-29T04:55:36.252556+00:00",
-   "attackdate": "2026-12-29T04:55:16.723072+00:00",
-   "country": "ZA",
-   "activity": "Healthcare",
-   "website": "",
-   "description": "private hospital group · South Africa | [PENDING EXPOSURE]",
-   "permalink": "https://www.ransomware.live/id/Q29tcGFueSAjNDI2QE4wbg",
-   "press": "",
-   "infostealer": false,
-   "id": "Q29tcGFueSAjNDI2QE4wbg"
-  },
-  {
-   "victim": "Company #425",
-   "group": "N0n",
-   "discovered": "2026-12-29T04:54:57.997482+00:00",
-   "attackdate": "2026-12-29T04:54:43.045506+00:00",
-   "country": "US",
-   "activity": "Professional Services",
-   "website": "",
-   "description": "law practice · United States | [PENDING EXPOSURE]",
-   "permalink": "https://www.ransomware.live/id/Q29tcGFueSAjNDI1QE4wbg",
-   "press": "",
-   "infostealer": false,
-   "id": "Q29tcGFueSAjNDI1QE4wbg"
-  },
-  {
-   "victim": "Standard Insurance",
-   "group": "Wasp",
-   "discovered": "2026-12-29T01:02:34.582101+00:00",
-   "attackdate": "2026-12-29T00:00:00+00:00",
-   "country": "US",
-   "activity": "Financial Services",
-   "website": "www.standard-insurance.com",
-   "description": "[AI generated] Standard Insurance, commonly known as Standard Insurance Company or \"The Standard,\" is a financial services provider based in the United States, headquartered in Portland, Oregon. It operates in the insurance and financial services industry, offering group and individual disability insurance, life insurance, retirement plans, and investment management services to businesses, organizations, and individual customers across the country.",
-   "permalink": "https://www.ransomware.live/id/U3RhbmRhcmQgSW5zdXJhbmNlQFdhc3A",
-   "press": "",
-   "infostealer": false,
-   "id": "U3RhbmRhcmQgSW5zdXJhbmNlQFdhc3A"
   }
  ]
 }
