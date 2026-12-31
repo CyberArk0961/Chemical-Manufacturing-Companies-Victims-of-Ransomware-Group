@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-31T00:08:22.733Z",
+ "last_updated": "2026-12-31T06:30:36.947Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 1898,
  "months": 12,
@@ -30,7 +30,7 @@
    "attackdate": "2026-12-30T22:50:06.310577+00:00",
    "country": "DE",
    "activity": "Manufacturing",
-   "website": "",
+   "website": "suesse-schachtel.de",
    "description": "Süße Schachtel Manufaktur is a German company specializing in the production of high-quality cardboard packaging and boxes for chocolates, sweets, and confectionery products. It offers both standard and customized packaging solutions, including personalized printing, embossing, and laser engraving, primarily for business customers.",
    "permalink": "https://www.ransomware.live/id/U8O8w59lIFNjaGFjaHRlbCBNYW51ZmFrdHVyQHBheWxvYWQ",
    "press": "",
