@@ -1,8 +1,64 @@
 {
- "last_updated": "2027-01-01T02:12:10.934Z",
+ "last_updated": "2027-01-01T09:50:59.360Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "DFD Russell Medical",
+   "group": "incransom",
+   "discovered": "2027-01-01T09:31:16.469755+00:00",
+   "attackdate": "2027-01-01T06:53:00+00:00",
+   "country": "US",
+   "activity": "Healthcare",
+   "website": "",
+   "description": "DFD Russell Medical Centers provides comprehensive, patient-centered healthcare services including adult and pediatric primary care, women's and men's health, integrated behavioral health, and diabetes management. They aim to serve individuals and families in their community, welcoming new patients and offering a range of wellness programs and assistance. The centers are recognized for their quality care and commitment to improving health outcomes. With multiple locations, they focus on delivering compassionate care tailored to the needs of their patients",
+   "permalink": "https://www.ransomware.live/id/REZEIFJ1c3NlbGwgTWVkaWNhbEBpbmNyYW5zb20",
+   "press": "",
+   "infostealer": false,
+   "id": "REZEIFJ1c3NlbGwgTWVkaWNhbEBpbmNyYW5zb20"
+  },
+  {
+   "victim": "API Healthcare (Symplr)",
+   "group": "Wasp",
+   "discovered": "2027-01-01T09:20:57.722576+00:00",
+   "attackdate": "2027-01-01T00:00:00+00:00",
+   "country": "US",
+   "activity": "Healthcare",
+   "website": "www.apihealthcare.com",
+   "description": "[AI generated] API Healthcare, now part of symplr, is a healthcare workforce management software provider based in the United States. It offers solutions for staffing, scheduling, time and attendance, and talent management tailored to hospitals and healthcare systems. Operating in the healthcare IT industry, symplr focuses on compliance, provider data management, and operational efficiency for healthcare organizations nationwide.",
+   "permalink": "https://www.ransomware.live/id/QVBJIEhlYWx0aGNhcmUgKFN5bXBscilAV2FzcA",
+   "press": "",
+   "infostealer": false,
+   "id": "QVBJIEhlYWx0aGNhcmUgKFN5bXBscilAV2FzcA"
+  },
+  {
+   "victim": "Carrington Colleges Group",
+   "group": "osiris",
+   "discovered": "2027-01-01T04:39:12.781774+00:00",
+   "attackdate": "2027-01-01T00:00:00+00:00",
+   "country": "US",
+   "activity": "Education",
+   "website": "",
+   "description": "Status: Countdown (publication 2027-01-08T04:00:26+00:00) | Country: United States | Revenue: $95,800,000 | Employees: 10001+",
+   "permalink": "https://www.ransomware.live/id/Q2FycmluZ3RvbiBDb2xsZWdlcyBHcm91cEBvc2lyaXM",
+   "press": "",
+   "infostealer": false,
+   "id": "Q2FycmluZ3RvbiBDb2xsZWdlcyBHcm91cEBvc2lyaXM"
+  },
+  {
+   "victim": "Yingli Green Energy Spain, S.L.U",
+   "group": "osiris",
+   "discovered": "2027-01-01T03:10:10.460849+00:00",
+   "attackdate": "2027-01-01T00:00:00+00:00",
+   "country": "ES",
+   "activity": "Energy & Utilities",
+   "website": "",
+   "description": "Status: Countdown (publication 2027-01-08T02:15:03+00:00) | Country: Spain | Revenue: $30,000,000 | Employees: 11-50",
+   "permalink": "https://www.ransomware.live/id/WWluZ2xpIEdyZWVuIEVuZXJneSBTcGFpbiwgUy5MLlVAb3Npcmlz",
+   "press": "",
+   "infostealer": false,
+   "id": "WWluZ2xpIEdyZWVuIEVuZXJneSBTcGFpbiwgUy5MLlVAb3Npcmlz"
+  },
   {
    "victim": "Carter Ledyard & Milburn",
    "group": "Paradox",
@@ -1346,62 +1402,6 @@
    "press": "",
    "infostealer": false,
    "id": "Q29tcGFueSAjNDM2QE4wbg"
-  },
-  {
-   "victim": "Chewy, Inc",
-   "group": "Falcon",
-   "discovered": "2026-12-29T08:22:33.549471+00:00",
-   "attackdate": "2026-12-29T08:22:14.647599+00:00",
-   "country": "US",
-   "activity": "Retail & E-Commerce",
-   "website": "",
-   "description": "Consumer Discretionary - (NYSE: CHWY) - The data in our possession is extensive, and you are fully aware of its contents, including sensitive customer information (PII, order records, and more), internal project documentation, employee PII, and other confidential materials.You have now been issued a final deadline. Westronglyrecommend returning to the conversation and addressing this matter before the deadline expires.You have now been warned.",
-   "permalink": "https://www.ransomware.live/id/Q2hld3ksIEluY0BGYWxjb24",
-   "press": "",
-   "infostealer": false,
-   "id": "Q2hld3ksIEluY0BGYWxjb24"
-  },
-  {
-   "victim": "V.K.D. Transport Limited",
-   "group": "emperador",
-   "discovered": "2026-12-29T08:21:37.307772+00:00",
-   "attackdate": "2026-12-29T06:45:00+00:00",
-   "country": "TT",
-   "activity": "Transportation",
-   "website": "",
-   "description": "V.K.D. Transport Limited \nTrinidad and Tobago\nYear founded: 2001\nActivities: \n- Transportation of fuel and cement\n- Transportation of bulk cargo \n- Warehouse logistics \n- Supply chain management\nThe archive mainly contains financial documents (about 4,000 files) [Sector: Transportation]",
-   "permalink": "https://www.ransomware.live/id/Vi5LLkQuIFRyYW5zcG9ydCBMaW1pdGVkQGVtcGVyYWRvcg",
-   "press": "",
-   "infostealer": false,
-   "id": "Vi5LLkQuIFRyYW5zcG9ydCBMaW1pdGVkQGVtcGVyYWRvcg"
-  },
-  {
-   "victim": "City Chain",
-   "group": "Orova",
-   "discovered": "2026-12-29T08:03:24.429989+00:00",
-   "attackdate": "2026-10-13T00:00:00+00:00",
-   "country": "SG",
-   "activity": "Retail & E-Commerce",
-   "website": "www.citychain.com.sg",
-   "description": "No outfit is truly complete without a watch, and there’s no better way to elevate your look than with a luxury watch from City Chain Singapore. Since opening our doors back in 1985, we have grown to become one of Singapore’s top watch retailers with 6 Singapore stores and over 300 locations across Asia.",
-   "permalink": "https://www.ransomware.live/id/Q2l0eSBDaGFpbkBPcm92YQ",
-   "press": "",
-   "infostealer": false,
-   "id": "Q2l0eSBDaGFpbkBPcm92YQ"
-  },
-  {
-   "victim": "Company #435",
-   "group": "N0n",
-   "discovered": "2026-12-29T07:26:20.491500+00:00",
-   "attackdate": "2026-12-29T07:26:06.407827+00:00",
-   "country": "FR",
-   "activity": "Technology",
-   "website": "",
-   "description": "AI proposal and questionnaire platform · France | [PENDING EXPOSURE]",
-   "permalink": "https://www.ransomware.live/id/Q29tcGFueSAjNDM1QE4wbg",
-   "press": "",
-   "infostealer": false,
-   "id": "Q29tcGFueSAjNDM1QE4wbg"
   }
  ]
 }
