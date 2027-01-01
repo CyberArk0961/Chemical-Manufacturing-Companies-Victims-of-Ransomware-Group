@@ -1,13 +1,58 @@
 {
- "last_updated": "2027-01-01T18:15:51.045Z",
+ "last_updated": "2027-01-01T23:51:16.554Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1759,
+ "count": 1766,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
- "chemical_matches": 156,
+ "chemical_matches": 157,
  "victims": [
+  {
+   "victim": "ISOGROUPE",
+   "group": "payload",
+   "discovered": "2027-01-01T19:14:12.638684+00:00",
+   "attackdate": "2026-12-27T00:00:00+00:00",
+   "country": "LU",
+   "activity": "Manufacturing",
+   "website": "isogroupe.lu",
+   "description": "ISOGROUPE is a Luxembourg-based group of seven specialised companies providing services in construction, renovation, building maintenance, electrical works, cleaning, landscaping and visual communications. Based in Soleuvre, Luxembourg, the group employs over 200 people and offers integrated solutions for a wide range of projects.",
+   "permalink": "https://www.ransomware.live/id/SVNPR1JPVVBFQHBheWxvYWQ",
+   "press": "",
+   "infostealer": false,
+   "id": "SVNPR1JPVVBFQHBheWxvYWQ",
+   "chemical": false
+  },
+  {
+   "victim": "RUMP STRAHLANLAGEN GmbH & Co. KG",
+   "group": "payload",
+   "discovered": "2027-01-01T19:13:22.032089+00:00",
+   "attackdate": "2027-01-01T19:12:50.090519+00:00",
+   "country": "DE",
+   "activity": "Manufacturing",
+   "website": "rump.de",
+   "description": "RUMP STRAHLANLAGEN GmbH & Co. KG is a German family-owned engineering company founded in 1969 and based in Salzkotten, Germany. The company specializes in the design and manufacture of industrial shot blasting equipment and systems for surface cleaning, finishing, and strengthening of metal components.",
+   "permalink": "https://www.ransomware.live/id/UlVNUCBTVFJBSExBTkxBR0VOIEdtYkggJiBDby4gS0dAcGF5bG9hZA",
+   "press": "",
+   "infostealer": false,
+   "id": "UlVNUCBTVFJBSExBTkxBR0VOIEdtYkggJiBDby4gS0dAcGF5bG9hZA",
+   "chemical": false
+  },
+  {
+   "victim": "Springer GmbH",
+   "group": "payload",
+   "discovered": "2027-01-01T19:12:31.312247+00:00",
+   "attackdate": "2027-01-01T19:11:59.218483+00:00",
+   "country": "DE",
+   "activity": "Manufacturing",
+   "website": "springer-gmbh.de",
+   "description": "Springer GmbH is a German manufacturing and trading company specializing in the production and supply of stainless steel pipe fittings, flanges, bends, valves, and other industrial components. The company serves industrial clients and wholesale distributors across Europe, with production and warehousing facilities in Germany and ISO 9001:2015 certification.",
+   "permalink": "https://www.ransomware.live/id/U3ByaW5nZXIgR21iSEBwYXlsb2Fk",
+   "press": "",
+   "infostealer": false,
+   "id": "U3ByaW5nZXIgR21iSEBwYXlsb2Fk",
+   "chemical": false
+  },
   {
    "victim": "Textil Firm - grabasa.mx",
    "group": "BlueWhale",
@@ -6846,6 +6891,21 @@
    "press": "",
    "infostealer": true,
    "id": "Z2Fib25tZWNhLmNvbSBsZWFrIGluY2lkZW50QEhZRkxPQ0s",
+   "chemical": false
+  },
+  {
+   "victim": "Haier",
+   "group": "everest",
+   "discovered": "2026-10-21T09:23:05.250376+00:00",
+   "attackdate": "2026-10-21T09:23:05.250376+00:00",
+   "country": "CN",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Listed on the Everest leak site; no details available.\n\nRecorded by RansomLook; no longer visible in the group's listings when added here.",
+   "permalink": "https://www.ransomware.live/id/SGFpZXJAZXZlcmVzdA",
+   "press": "",
+   "infostealer": false,
+   "id": "SGFpZXJAZXZlcmVzdA",
    "chemical": false
   },
   {
@@ -14752,6 +14812,21 @@
    "infostealer": false,
    "id": "U3RlcGhlbnMgUHJlY2lzaW9uQGRyYWdvbmZvcmNl",
    "chemical": false
+  },
+  {
+   "victim": "abc-engines.com",
+   "group": "Leaknet",
+   "discovered": "2026-07-14T21:34:03+00:00",
+   "attackdate": "2026-07-14T21:34:03+00:00",
+   "country": "BE",
+   "activity": "Manufacturing",
+   "website": "abc-engines.com",
+   "description": "Anglo Belgian Corp: NATO's Nightmare? 6TB of Submarine Secrets, Nuclear Plant Schematics, Classified Warship Designs Went Public",
+   "permalink": "https://www.ransomware.live/id/YWJjLWVuZ2luZXMuY29tQExlYWtuZXQ",
+   "press": "",
+   "infostealer": false,
+   "id": "YWJjLWVuZ2luZXMuY29tQExlYWtuZXQ",
+   "chemical": true
   },
   {
    "victim": "spectrumchemical.com",
@@ -23049,6 +23124,21 @@
    "chemical": false
   },
   {
+   "victim": "hb-brantner.at",
+   "group": "Leaknet",
+   "discovered": "2026-03-10T19:38:50+00:00",
+   "attackdate": "2026-03-10T19:38:50+00:00",
+   "country": "AT",
+   "activity": "Manufacturing",
+   "website": "hb-brantner.at",
+   "description": "HB Brantner: When Your Trailers Are Stronger Than Your Security",
+   "permalink": "https://www.ransomware.live/id/aGItYnJhbnRuZXIuYXRATGVha25ldA",
+   "press": "",
+   "infostealer": true,
+   "id": "aGItYnJhbnRuZXIuYXRATGVha25ldA",
+   "chemical": false
+  },
+  {
    "victim": "tazzetti.com",
    "group": "dragonforce",
    "discovered": "2026-03-10T13:52:24.724034+00:00",
@@ -25311,6 +25401,21 @@
    "press": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=150054&spoke_date=20251208&co_id=4306",
    "infostealer": false,
    "id": "WWVtIENoaW8gQ29AZHJhZ29uZm9yY2U",
+   "chemical": false
+  },
+  {
+   "victim": "barryequipment.com",
+   "group": "Leaknet",
+   "discovered": "2026-02-13T19:42:47+00:00",
+   "attackdate": "2026-02-13T19:42:47+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "barryequipment.com",
+   "description": "Barry Equipment: Big Machines, Big Leaks (and Even Bigger Questions)",
+   "permalink": "https://www.ransomware.live/id/YmFycnllcXVpcG1lbnQuY29tQExlYWtuZXQ",
+   "press": "",
+   "infostealer": false,
+   "id": "YmFycnllcXVpcG1lbnQuY29tQExlYWtuZXQ",
    "chemical": false
   },
   {
