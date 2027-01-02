@@ -1,8 +1,36 @@
 {
- "last_updated": "2027-01-01T23:51:16.539Z",
+ "last_updated": "2027-01-02T06:29:32.751Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
  "count": 100,
  "victims": [
+  {
+   "victim": "Clayton Homes",
+   "group": "Whitearmor",
+   "discovered": "2027-01-02T03:59:11.126493+00:00",
+   "attackdate": "2027-01-02T00:47:04.316494+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Clayton Homes is a leading American homebuilding company specializing in manufactured, modular, and site-built homes. Founded in 1956, the company focuses on providing affordable, high-quality housing with customizable designs and modern features. Clayton Homes is committed to making homeownership more accessible through innovative construction methods, customer-focused services, and a wide range of housing solutions.\n\nWhat we currently hold includes the following tables : employees_directory,worker_records,org_chart,sharepoint_compliance which contains ~15.4K rows of employee records, and 15,",
+   "permalink": "https://www.ransomware.live/id/Q2xheXRvbiBIb21lc0BXaGl0ZWFybW9y",
+   "press": "",
+   "infostealer": false,
+   "id": "Q2xheXRvbiBIb21lc0BXaGl0ZWFybW9y"
+  },
+  {
+   "victim": "GreenFi",
+   "group": "CuckLeaks",
+   "discovered": "2027-01-02T01:51:03.947022+00:00",
+   "attackdate": "2027-01-02T01:51:02.941747+00:00",
+   "country": "US",
+   "activity": "Financial Services",
+   "website": "",
+   "description": "GreenFi is a climate-focused financial technology company offering checking, savings, and debit card services through Coastal Community Bank, an FDIC-member bank. Its features include cash back, optional purchase round-ups for tree planting, and savings interest; rates and terms can change.",
+   "permalink": "https://www.ransomware.live/id/R3JlZW5GaUBDdWNrTGVha3M",
+   "press": "",
+   "infostealer": false,
+   "id": "R3JlZW5GaUBDdWNrTGVha3M"
+  },
   {
    "victim": "Sovos",
    "group": "Whitearmor",
@@ -1374,34 +1402,6 @@
    "press": "",
    "infostealer": true,
    "id": "Q2hpZXNpQFJlZCBKb2hu"
-  },
-  {
-   "victim": "AstraZeneca",
-   "group": "Red John",
-   "discovered": "2026-12-30T09:59:57.576308+00:00",
-   "attackdate": "2026-12-29T00:00:00+00:00",
-   "country": "GB",
-   "activity": "Healthcare",
-   "website": "astrazeneca.com",
-   "description": "[RJ-010] We've reached out to AstraZeneca in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n19,052 field-force staff records, 75,228 meeting attendee rows, 378 KOL doctor profiles, 3 CRM admin accounts, 84 leadership rows and 237 legal/compliance rows.",
-   "permalink": "https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4",
-   "press": "",
-   "infostealer": true,
-   "id": "QXN0cmFaZW5lY2FAUmVkIEpvaG4"
-  },
-  {
-   "victim": "Takeda",
-   "group": "Red John",
-   "discovered": "2026-12-30T09:59:23.060528+00:00",
-   "attackdate": "2026-12-29T00:00:00+00:00",
-   "country": "JP",
-   "activity": "Healthcare",
-   "website": "takeda.com",
-   "description": "[RJ-011] We've reached out to Takeda in the past, they did not respond. They now have 30 days left to reply before their data is posted.\n106,704 doctor records, 9,015 personnel records, 20 CRM admin accounts, 165 leadership rows and 109 legal/compliance rows.",
-   "permalink": "https://www.ransomware.live/id/VGFrZWRhQFJlZCBKb2hu",
-   "press": "",
-   "infostealer": true,
-   "id": "VGFrZWRhQFJlZCBKb2hu"
   }
  ]
 }

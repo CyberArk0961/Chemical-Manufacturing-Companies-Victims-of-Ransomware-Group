@@ -1,13 +1,28 @@
 {
- "last_updated": "2027-01-01T23:51:16.554Z",
+ "last_updated": "2027-01-02T06:29:32.771Z",
  "source": "ransomware.live API PRO – https://www.ransomware.live (leak-site claims, not confirmed incidents)",
- "count": 1766,
+ "count": 1767,
  "months": 12,
  "sectors": [
   "Manufacturing"
  ],
  "chemical_matches": 157,
  "victims": [
+  {
+   "victim": "Clayton Homes",
+   "group": "Whitearmor",
+   "discovered": "2027-01-02T03:59:11.126493+00:00",
+   "attackdate": "2027-01-02T00:47:04.316494+00:00",
+   "country": "US",
+   "activity": "Manufacturing",
+   "website": "",
+   "description": "Clayton Homes is a leading American homebuilding company specializing in manufactured, modular, and site-built homes. Founded in 1956, the company focuses on providing affordable, high-quality housing with customizable designs and modern features. Clayton Homes is committed to making homeownership more accessible through innovative construction methods, customer-focused services, and a wide range of housing solutions.\n\nWhat we currently hold includes the following tables : employees_directory,worker_records,org_chart,sharepoint_compliance which contains ~15.4K rows of employee records, and 15,",
+   "permalink": "https://www.ransomware.live/id/Q2xheXRvbiBIb21lc0BXaGl0ZWFybW9y",
+   "press": "",
+   "infostealer": false,
+   "id": "Q2xheXRvbiBIb21lc0BXaGl0ZWFybW9y",
+   "chemical": false
+  },
   {
    "victim": "ISOGROUPE",
    "group": "payload",
